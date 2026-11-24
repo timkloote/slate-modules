@@ -1,0 +1,1766 @@
+{
+  "part_8dcd694e-857d-4e0a-a239-e0ef0bf6347c": {
+    "role": "Document setup and analytics",
+    "description": "Provides document metadata, loads the shared grad-admissions.js application and temporary module-review.js inspector, and initializes Google Tag Manager. This is infrastructure rather than applicant-facing copy.",
+    "notes": [
+      "The active application and review scripts use timkloote.github.io review URLs. Production CDN replacements are recorded in LAUNCH comments; those comments do not load a second script.",
+      "Confirm the approved application asset URL and whether to retire the temporary review inspector at launch. The actual filename is grad-admissions.js, not grad-portal.js.",
+      "Main View also reads the hidden #md5guid value through jQuery, uses sessionStorage event keys, and pushes a saved event to dataLayer. It contains two Tag Manager bootstraps, unlike the single-container setup in most other document heads."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "4c7c1dca7b50366249dd6fb2ffeafed46fff7af4c59a8c943bf4386ebe08a68d"
+  },
+  "part_22b2ddb0-57f8-43df-b2e1-96005671d10b": {
+    "role": "Navigation header",
+    "description": "Renders the branded portal header, links to Home, Submit Request and FCE Tracker, and the account menu for changing email, changing password, or logging out.",
+    "notes": [
+      "Current markup supplies navigation controls without an embedded script tag. The shared grad-admissions.js application enhances mobile navigation and focus behavior; validate the full page rather than the header alone."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "3b6b8002fbdd31a144693d21c467080b81df1a867967303a23c20cd199243a72"
+  },
+  "part_778356df-60b6-42b1-b574-26f514afc626": {
+    "role": "Footer markup",
+    "description": "Renders university branding, campus and social links, emergency, privacy and accessibility links, the current-year copyright, and the Cookie Preferences area.",
+    "notes": [
+      "The current footer has no embedded script tags. Historical DOM originals contained scripts; retained view behavior now appears in the separate Javascript module, not inside this footer.",
+      "The footer still contains the declarative NUGlobalElements.trustarc() binding and a Cookie Preferences preview label. Cookie behavior depends on the live global runtime and requires verification."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a60da19133881d52e697c9339bc7c72eb2c6f5aceea905298665140248874f41"
+  },
+  "part_7246e5f7-7ffa-472d-b5d5-95e52786c36e": {
+    "role": "Document setup and analytics",
+    "description": "Provides document metadata, loads the shared grad-admissions.js application and temporary module-review.js inspector, and initializes Google Tag Manager. This is infrastructure rather than applicant-facing copy.",
+    "notes": [
+      "The active application and review scripts use timkloote.github.io review URLs. Production CDN replacements are recorded in LAUNCH comments; those comments do not load a second script.",
+      "Confirm the approved application asset URL and whether to retire the temporary review inspector at launch. The actual filename is grad-admissions.js, not grad-portal.js."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "36ad351e64d76fc125751b1b44f0c97aa1b93bae8c32ab39176fcec93965f2e7"
+  },
+  "part_839a61f6-dd38-4f2c-a283-871922b58825": {
+    "role": "Navigation header",
+    "description": "Renders the branded portal header, links to Home, Submit Request and FCE Tracker, and the account menu for changing email, changing password, or logging out.",
+    "notes": [
+      "Current markup supplies navigation controls without an embedded script tag. The shared grad-admissions.js application enhances mobile navigation and focus behavior; validate the full page rather than the header alone."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f54b36656132be595c4227763e91de7ed3c62d85c40adde96337a455d1a66bf1"
+  },
+  "part_f384a223-86ca-4b77-9405-b3a8954837f1": {
+    "role": "Footer markup",
+    "description": "Renders university branding, campus and social links, emergency, privacy and accessibility links, the current-year copyright, and the Cookie Preferences area.",
+    "notes": [
+      "The current footer has no embedded script tags. Historical DOM originals contained scripts; retained view behavior now appears in the separate Javascript module, not inside this footer.",
+      "The footer still contains the declarative NUGlobalElements.trustarc() binding and a Cookie Preferences preview label. Cookie behavior depends on the live global runtime and requires verification."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ca381dd0d0dac126a092f95f3b65acb4435199737d1838d85b462073da810bca"
+  },
+  "part_510dc0b8-3e49-4385-a4c6-c35caa4ce961": {
+    "role": "View behavior script",
+    "description": "On DOMContentLoaded, prepends a Visit Campus heading and introduction when an .applicant_events_widget exists. It is a behavior module with no standalone visible copy.",
+    "notes": [
+      "A separate Legacy Portal Code block retains old checklist, decision, form, application-fee, external-link and application-switcher adjustments as commented reference code. Those adjustments do not execute.",
+      "The source comments state that the former maincolumn, leftcolumn and rightcolumn DOM-moving logic was removed. Current column grouping is owned by the shared application script."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "8c45c03a4b3d213c0d9b5a2bb746ac249b4187ea26efd7989a29948958c1158e"
+  },
+  "part_89c76a84-692e-4707-b1c8-3856bb77ab36": {
+    "role": "Document setup and analytics",
+    "description": "Provides document metadata, loads the shared grad-admissions.js application and temporary module-review.js inspector, and initializes Google Tag Manager. This is infrastructure rather than applicant-facing copy.",
+    "notes": [
+      "The active application and review scripts use timkloote.github.io review URLs. Production CDN replacements are recorded in LAUNCH comments; those comments do not load a second script.",
+      "Confirm the approved application asset URL and whether to retire the temporary review inspector at launch. The actual filename is grad-admissions.js, not grad-portal.js."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "4b0f5976def2b060a18b56e026953af4bf098228fe6d8ccdba587994ce74b0bf"
+  },
+  "part_bcdee9b3-b2a5-44be-ba7e-2804a18bf2f3": {
+    "role": "Navigation header",
+    "description": "Renders the branded portal header, links to Home, Submit Request and FCE Tracker, and the account menu for changing email, changing password, or logging out.",
+    "notes": [
+      "Current markup supplies navigation controls without an embedded script tag. The shared grad-admissions.js application enhances mobile navigation and focus behavior; validate the full page rather than the header alone."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "7d067d10fb38620ccfc7a8f4b4b000d39a4bc8e00ea157b42cdac4ac325c9271"
+  },
+  "part_abb8f8bb-0dfb-496c-ba92-911ccc01653e": {
+    "role": "Footer markup",
+    "description": "Renders university branding, campus and social links, emergency, privacy and accessibility links, the current-year copyright, and the Cookie Preferences area.",
+    "notes": [
+      "The current footer has no embedded script tags. Historical DOM originals contained scripts; retained view behavior now appears in the separate Javascript module, not inside this footer.",
+      "The footer still contains the declarative NUGlobalElements.trustarc() binding and a Cookie Preferences preview label. Cookie behavior depends on the live global runtime and requires verification."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ca381dd0d0dac126a092f95f3b65acb4435199737d1838d85b462073da810bca"
+  },
+  "part_bdd0cd2c-3fcb-4b91-a688-5240f7cc9895": {
+    "role": "View behavior script",
+    "description": "On DOMContentLoaded, prepends a Visit Campus heading and introduction when an .applicant_events_widget exists. It is a behavior module with no standalone visible copy.",
+    "notes": [
+      "A separate Legacy Portal Code block retains old checklist, decision, form, application-fee, external-link and application-switcher adjustments as commented reference code. Those adjustments do not execute.",
+      "The source comments state that the former maincolumn, leftcolumn and rightcolumn DOM-moving logic was removed. Current column grouping is owned by the shared application script."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "15413e870949af5b04e85fc47b73ade58f8b29a29d7621abf8f4938d433b0286"
+  },
+  "part_f50a9c10-afa7-487d-94a4-fc14f6f5687e": {
+    "role": "Document setup and analytics",
+    "description": "Provides document metadata, loads the shared grad-admissions.js application and temporary module-review.js inspector, and initializes Google Tag Manager. This is infrastructure rather than applicant-facing copy.",
+    "notes": [
+      "The active application and review scripts use timkloote.github.io review URLs. Production CDN replacements are recorded in LAUNCH comments; those comments do not load a second script.",
+      "Confirm the approved application asset URL and whether to retire the temporary review inspector at launch. The actual filename is grad-admissions.js, not grad-portal.js."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "69aed33d3f45400b4837e5692b7aa5f0b648fde73b0f446b0c1440784655f930"
+  },
+  "part_a7f3265c-2f77-4154-87ee-f7565504669b": {
+    "role": "Navigation header",
+    "description": "Renders the branded portal header, links to Home, Submit Request and FCE Tracker, and the account menu for changing email, changing password, or logging out.",
+    "notes": [
+      "Current markup supplies navigation controls without an embedded script tag. The shared grad-admissions.js application enhances mobile navigation and focus behavior; validate the full page rather than the header alone."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f54b36656132be595c4227763e91de7ed3c62d85c40adde96337a455d1a66bf1"
+  },
+  "part_64bf00b6-bc17-4233-af77-895694d83c37": {
+    "role": "Footer markup",
+    "description": "Renders university branding, campus and social links, emergency, privacy and accessibility links, the current-year copyright, and the Cookie Preferences area.",
+    "notes": [
+      "The current footer has no embedded script tags. Historical DOM originals contained scripts; retained view behavior now appears in the separate Javascript module, not inside this footer.",
+      "The footer still contains the declarative NUGlobalElements.trustarc() binding and a Cookie Preferences preview label. Cookie behavior depends on the live global runtime and requires verification."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ca381dd0d0dac126a092f95f3b65acb4435199737d1838d85b462073da810bca"
+  },
+  "part_d294f2b1-29f5-478e-b007-b52a4d420a6d": {
+    "role": "View behavior script",
+    "description": "On DOMContentLoaded, prepends a Visit Campus heading and introduction when an .applicant_events_widget exists. It is a behavior module with no standalone visible copy.",
+    "notes": [
+      "A separate Legacy Portal Code block retains old checklist, decision, form, application-fee, external-link and application-switcher adjustments as commented reference code. Those adjustments do not execute.",
+      "The source comments state that the former maincolumn, leftcolumn and rightcolumn DOM-moving logic was removed. Current column grouping is owned by the shared application script."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "cbf0f26ccdf260318c0c33c4c54e46889e5ac0302a4e91c9e671e327935121d3"
+  },
+  "part_7975a969-971d-478c-bc23-100a81e4a197": {
+    "role": "Document setup and analytics",
+    "description": "Provides document metadata, loads the shared grad-admissions.js application and temporary module-review.js inspector, and initializes Google Tag Manager. This is infrastructure rather than applicant-facing copy.",
+    "notes": [
+      "The active application and review scripts use timkloote.github.io review URLs. Production CDN replacements are recorded in LAUNCH comments; those comments do not load a second script.",
+      "Confirm the approved application asset URL and whether to retire the temporary review inspector at launch. The actual filename is grad-admissions.js, not grad-portal.js."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "e70f284e6ec8f5aa7782b9737e7170fe76f6faaae40b83ed553e0663b0ac2d01"
+  },
+  "part_25c95b6a-908a-43e0-ad31-1004700276ce": {
+    "role": "Navigation header",
+    "description": "Renders the branded portal header, links to Home, Submit Request and FCE Tracker, and the account menu for changing email, changing password, or logging out.",
+    "notes": [
+      "Current markup supplies navigation controls without an embedded script tag. The shared grad-admissions.js application enhances mobile navigation and focus behavior; validate the full page rather than the header alone."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f54b36656132be595c4227763e91de7ed3c62d85c40adde96337a455d1a66bf1"
+  },
+  "part_ebf059b9-3c87-4f50-9dc9-11129806b70c": {
+    "role": "Footer markup",
+    "description": "Renders university branding, campus and social links, emergency, privacy and accessibility links, the current-year copyright, and the Cookie Preferences area.",
+    "notes": [
+      "The current footer has no embedded script tags. Historical DOM originals contained scripts; retained view behavior now appears in the separate Javascript module, not inside this footer.",
+      "The footer still contains the declarative NUGlobalElements.trustarc() binding and a Cookie Preferences preview label. Cookie behavior depends on the live global runtime and requires verification."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "9cc6e5cd662aafc0fa3794180b6896fb63ec769675e4d069815b1391e4a4ec21"
+  },
+  "part_a5a9f081-fac9-4226-beb4-fb995b37f4a6": {
+    "role": "View behavior script",
+    "description": "On DOMContentLoaded, prepends a Visit Campus heading and introduction when an .applicant_events_widget exists. It is a behavior module with no standalone visible copy.",
+    "notes": [
+      "A separate Legacy Portal Code block retains old checklist, decision, form, application-fee, external-link and application-switcher adjustments as commented reference code. Those adjustments do not execute.",
+      "The source comments state that the former maincolumn, leftcolumn and rightcolumn DOM-moving logic was removed. Current column grouping is owned by the shared application script."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "31d79ffb267e7892023c6b9f245b0f9a2e8452377f4096567708f44a2e9c2e21"
+  },
+  "part_e888eae8-78f0-4206-a403-3d7e9ccb3f5e": {
+    "role": "Document setup and analytics",
+    "description": "Provides document metadata, loads the shared grad-admissions.js application and temporary module-review.js inspector, and initializes Google Tag Manager. This is infrastructure rather than applicant-facing copy.",
+    "notes": [
+      "The active application and review scripts use timkloote.github.io review URLs. Production CDN replacements are recorded in LAUNCH comments; those comments do not load a second script.",
+      "Confirm the approved application asset URL and whether to retire the temporary review inspector at launch. The actual filename is grad-admissions.js, not grad-portal.js."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "1ed58b8f26f920d869e833075fce95762004b436c5a882b201ffd265dd42bef5"
+  },
+  "part_13313e7c-da42-432d-996a-09fc94342fdc": {
+    "role": "Navigation header",
+    "description": "Renders the branded portal header, links to Home, Submit Request and FCE Tracker, and the account menu for changing email, changing password, or logging out.",
+    "notes": [
+      "Current markup supplies navigation controls without an embedded script tag. The shared grad-admissions.js application enhances mobile navigation and focus behavior; validate the full page rather than the header alone."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f7b541c5a3ed892ba97079d2de94e62108fcaec3c170918b7fd9ab2028f64244"
+  },
+  "part_74bacacc-54a2-4402-9577-00225c89c044": {
+    "role": "Footer markup",
+    "description": "Renders university branding, campus and social links, emergency, privacy and accessibility links, the current-year copyright, and the Cookie Preferences area.",
+    "notes": [
+      "The current footer has no embedded script tags. Historical DOM originals contained scripts; retained view behavior now appears in the separate Javascript module, not inside this footer.",
+      "The footer still contains the declarative NUGlobalElements.trustarc() binding and a Cookie Preferences preview label. Cookie behavior depends on the live global runtime and requires verification."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "565df5ce3ebe7b4c5687b829572a6c9c9ccf10e0d2684532b0facdd4d4386971"
+  },
+  "part_ed819ba2-e064-48ae-a6e5-dcec96112ef5": {
+    "role": "View behavior script",
+    "description": "On DOMContentLoaded, prepends a Visit Campus heading and introduction when an .applicant_events_widget exists. It is a behavior module with no standalone visible copy.",
+    "notes": [
+      "A separate Legacy Portal Code block retains old checklist, decision, form, application-fee, external-link and application-switcher adjustments as commented reference code. Those adjustments do not execute.",
+      "The source comments state that the former maincolumn, leftcolumn and rightcolumn DOM-moving logic was removed. Current column grouping is owned by the shared application script."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "0725b90c1135f3298d336fc5693dff95b752b3e904aa76ade5c06e11c5ebd131"
+  },
+  "part_7e991974-a674-4494-8bba-95ebf4203a7d": {
+    "role": "Document setup and analytics",
+    "description": "Provides document metadata, loads the shared grad-admissions.js application and temporary module-review.js inspector, and initializes Google Tag Manager. This is infrastructure rather than applicant-facing copy.",
+    "notes": [
+      "The active application and review scripts use timkloote.github.io review URLs. Production CDN replacements are recorded in LAUNCH comments; those comments do not load a second script.",
+      "Confirm the approved application asset URL and whether to retire the temporary review inspector at launch. The actual filename is grad-admissions.js, not grad-portal.js."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "5c5ada902195eec845f354c51230dbd8ed4bb84b0673edffa48ddbcbb9968656"
+  },
+  "part_e18cad3d-1965-4ada-a8e5-d77b09c2ea94": {
+    "role": "Navigation header",
+    "description": "Renders the branded portal header, links to Home, Submit Request and FCE Tracker, and the account menu for changing email, changing password, or logging out.",
+    "notes": [
+      "Current markup supplies navigation controls without an embedded script tag. The shared grad-admissions.js application enhances mobile navigation and focus behavior; validate the full page rather than the header alone."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f54b36656132be595c4227763e91de7ed3c62d85c40adde96337a455d1a66bf1"
+  },
+  "part_5480c46c-1489-4afa-b8c5-b2348ebdca2c": {
+    "role": "Footer markup",
+    "description": "Renders university branding, campus and social links, emergency, privacy and accessibility links, the current-year copyright, and the Cookie Preferences area.",
+    "notes": [
+      "The current footer has no embedded script tags. Historical DOM originals contained scripts; retained view behavior now appears in the separate Javascript module, not inside this footer.",
+      "The footer still contains the declarative NUGlobalElements.trustarc() binding and a Cookie Preferences preview label. Cookie behavior depends on the live global runtime and requires verification."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "42ad0ac1b1a9320c8f1f3b3e7e69f74dcb630b83befdd9a31ac661769f3aa73c"
+  },
+  "part_9cb7e0da-e5bc-4a50-8521-28b65b24f6f5": {
+    "role": "View behavior script",
+    "description": "On DOMContentLoaded, prepends a Visit Campus heading and introduction when an .applicant_events_widget exists. It is a behavior module with no standalone visible copy.",
+    "notes": [
+      "A separate Legacy Portal Code block retains old checklist, decision, form, application-fee, external-link and application-switcher adjustments as commented reference code. Those adjustments do not execute.",
+      "The source comments state that the former maincolumn, leftcolumn and rightcolumn DOM-moving logic was removed. Current column grouping is owned by the shared application script."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "424cd91252b29607891c3745fc82362bd499275b23bee480a28598bac8225a3c"
+  },
+  "part_a3f7d186-b8fd-42aa-8eb2-bdfab5df1bfe": {
+    "role": "Empty document metadata placeholder",
+    "description": "Contains charset and viewport metadata, but no active stylesheet links, style blocks, scripts, or applicant-facing content. The Styles SOL name is historical and does not describe current styling.",
+    "notes": [
+      "The workbook note CAN DELETE is a proposed action, not an applied deletion. Confirm retirement explicitly."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "e9c7b72b34353d7a5f9580c511e671e4372dae4e8bc7be83a8a8f016f11db04c"
+  },
+  "part_a2e9de08-526e-40d4-bd75-3a02489b07ed": {
+    "role": "Chatbot embed loader",
+    "description": "Loads the Jill chatbot through a Slate live embed script. The module itself contains no chat interface markup; the external embed supplies it.",
+    "notes": [
+      "Check the live chatbot configuration and integration in Slate. Isolated module previews disable imported scripts."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "bc0dcec77006164d72c22117dbc84217e6f14fc25fdcaf4e4ca81f5b631c3fa7"
+  },
+  "part_2a9e49d2-9216-4e2d-9f81-590061f14216": {
+    "role": "Hidden analytics data bridge",
+    "description": "Places the md5perguid Liquid value in a display:none span with ID md5guid. Main View Document Head reads that element to associate a stored analytics event with the current user.",
+    "notes": [
+      "This part should not display applicant-facing copy. Removing or renaming the span affects the document-head analytics dependency."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a7c820a10dd629edb61c6cee1f4333e028fdc98116f1bf02706e2c043893d98f"
+  },
+  "part_fcdea16e-81e8-4213-b263-b39027ef914d": {
+    "role": "Personalized applicant message",
+    "description": "Greets the applicant by preferred name, explains portal status updates, and displays the applicant ID. A Liquid condition controls the additional upload, Submit Request and account-management instructions.",
+    "notes": [
+      "The audience wording in the inventory name is not a substitute for the missing Slate visibility rule."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ee037e9c5648dd3a1ed22257689bc9f6d338c11a9b75e68ea096f037f06ebf84"
+  },
+  "part_6f8684c7-6a3b-4e4f-ac2f-7b37c660c87e": {
+    "role": "Empty message placeholder",
+    "description": "The current London pre-admit and deny source contains an empty body. No applicant-facing message, embedded script, or style is supplied.",
+    "notes": [
+      "Resolve whether this variant should receive copy or be retired. The module name alone does not establish expected live output."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "63904cb582d2b7cb004fd2c25e003651a1bf90e6504f46ca34d2579225352d70"
+  },
+  "part_3bab3fe1-b813-4f67-bbfa-280d4f0cee4d": {
+    "role": "Personalized applicant message",
+    "description": "Welcomes School of Law applicants, asks them to check application updates, and directs them to Submit Request for further portal features. The greeting uses preferred-name Liquid data.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "9a6741cb1fca642cd0ab482148eaa9e45c3e7f8990629425e68b163192dcef81"
+  },
+  "part_d737d959-999d-411f-ae5c-3ce016657746": {
+    "role": "Waitlist information and form link",
+    "description": "Explains the School of Law waitlist review process, provides admissions contact information and FAQs, and links to the Waitlist Withdrawal Form.",
+    "notes": [
+      "Review the summer timing and statement about admitting candidates this year for the intended release cycle."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "51abbcf88600a054254ba9918e346030e5a1a35efac9ee93e95affdd06160aa5"
+  },
+  "part_514ec63d-4f0d-48f7-81c3-156ce07ea502": {
+    "role": "Admission congratulations message",
+    "description": "Displays the general offer-of-admission congratulations message with a Liquid program name. It contains applicant-facing welcome copy rather than a decision-letter download.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "61a27e586abf71ee0ad51c3ed29b65ac7b0769f9172c4c302f53827533799eb9"
+  },
+  "part_51e989ae-475d-47c0-a793-ace50bbc502f": {
+    "role": "London offer message",
+    "description": "Welcomes the applicant to the offered London programme and explains that the portal contains offer acceptance and preparation information. The programme name is supplied by Liquid.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "2b06880afb37c1d1e84100acad9633115683cdaf3f1dbb38a056ce6939816905"
+  },
+  "part_c0068e80-c4ce-4670-91ad-27b4b38e0295": {
+    "role": "DMSB admission message",
+    "description": "Displays the DMSB congratulations variant using dmsb_deliver_name for the programme name rather than the general program value.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "7b07899348df8c7784b4dc308acedb456bf49319a0b912b42c90ab4c46fd0fcc"
+  },
+  "part_4f1d8232-4366-47e9-9b4b-61a969a85d46": {
+    "role": "Business Analytics admission message",
+    "description": "Displays a congratulations message with the MS in Business Analytics programme name written directly into the source.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a8969a43b565d6553a537d5fe3bb24c0d11e3332b1c7b41ae6598efc2ac409ad"
+  },
+  "part_58a1d106-cf46-40aa-86e1-b25937f5d186": {
+    "role": "Admission and scholarship message",
+    "description": "Congratulates the School of Law JD applicant on admission and a scholarship, and tells them to download the scholarship letter below.",
+    "notes": [
+      "The actual scholarship link is supplied elsewhere; check that the corresponding letter action is visible in the same Slate scenario."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c1e188870c00e0e752e959fbd57fd2f50b07ad2f8db32d96cd5028d8b6287edb"
+  },
+  "part_c32c614e-f34f-42a8-8f12-e6f265541190": {
+    "role": "Applicant navigation message",
+    "description": "Greets the applicant and points them to Submit Request and Manage Your Account. It does not itself include a denial decision or a decision-letter link.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "9ee4778613afadedd9e535fe9c7b45c0ee022f9e92a9038a4b0cb7b8c5e4f857"
+  },
+  "part_e6b7d75d-028e-4616-a1ce-826931de6e3f": {
+    "role": "Khoury welcome media",
+    "description": "Introduces the Khoury campus welcome content and inserts the campus name from nu_campus. Review the associated image or embed references listed with this module.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f409f571675a86b13df25e727894016f1707e52f8c21fc65259ff9f26de4fb0c"
+  },
+  "part_d223477e-44b2-40c5-beba-babaa2f711d7": {
+    "role": "Khoury community media",
+    "description": "Introduces media featuring Khoury College community members. The short text is paired with the module media rather than a form or portal widget.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "26cb07d552a6e2bfb383d26d0c2cd3894146a77244cd04474c7e9c17e71307d9"
+  },
+  "part_91c256e0-3e69-4796-b473-f6d3203a857b": {
+    "role": "Khoury programme director media",
+    "description": "Introduces media from the programme director. The module is a content and media block, not a workflow script.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "aa811c6bd57600237738d5097f88fd0fc1c29829931806812c1d9071319d20a3"
+  },
+  "part_45e227e6-bfc9-4524-b68e-1de8fa0c98c3": {
+    "role": "Conditional COE media",
+    "description": "Contains Liquid branches for COE media flags that select embedded content. It has little visible text outside those conditional embeds.",
+    "notes": [
+      "Review every required media variant in Slate; static previews can expose multiple Liquid branches together."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "d54c3ae419b22e657f506538b738d2e32650344cdc66110efbe1e64d04e2237c"
+  },
+  "part_57c7a7ec-98e4-45eb-af46-74ff854fb8ed": {
+    "role": "Enrollment agreement notice",
+    "description": "Explains the enrollment agreement, expected Adobe Sign email, signing deadline and FAQ resource. It is explanatory content, not an agreement-signing form.",
+    "notes": [
+      "Have the responsible content owner confirm the process, wording and deadline before release."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "0dc2f859fb5cdb22dd949ed0ca3d878af30c599ee98c4f1b694fc35594828d5e"
+  },
+  "part_552ae6b5-0896-45e6-b35d-84a4af9e7958": {
+    "role": "Canada enrollment confirmation message",
+    "description": "Thanks the applicant for confirming enrollment and links to OGS Canada for PAL process updates.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "8f05596b408fbcbb15389dfd376c8bca4726759e9e3fb3caea5089000450975a"
+  },
+  "part_866bccc5-79e2-49d5-a554-c4b91ae7cbd2": {
+    "role": "Canada PAL and deposit notice",
+    "description": "Contains Canada PAL messaging with a Fall 2025 reference, deposit amounts, a campus-preference explanation and a statement about refunds for a prior deposit.",
+    "notes": [
+      "Review the dated references, amounts and policy statements with the responsible team for 2027. These are existing source claims, not independently verified policy."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "7149fbdcdb87507564e6a3a410cb2031ff7931af359b8d419015406da29b0e07"
+  },
+  "part_3dc748bd-04ee-4f95-a26d-270eefa86e43": {
+    "role": "Financial status form action",
+    "description": "Introduces the optional US Financial Status Form and links to it. The copy says completion will not affect the admission decision.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "fdf352e903a9a00dad08923587e78c3e045d6dac6bfb9ccb01d7a411cee047be"
+  },
+  "part_fcb2b63c-5fa2-4548-848c-d5630e0616f1": {
+    "role": "Financial status form action",
+    "description": "Introduces the optional Canada Financial Status Form and links to it. This variant also states that completion will not affect PAL eligibility.",
+    "notes": [
+      "Confirm the PAL-related statement with the content owner."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "2d75b4d01be7e57c9689102c649789b35239444cb8386111d25fa3f2a41842f2"
+  },
+  "part_98058282-38ac-4d05-8e9c-9ef218c41382": {
+    "role": "Financial status form action",
+    "description": "Introduces the optional UK Financial Status Form and links to it. The copy says completion will not affect the admission decision.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a6f5e2713ea7aa3e3d0d9dc9f0ddeffa3cf8e494f33cc05c3e4d9d6c172f5935"
+  },
+  "part_532cee0b-66dc-4551-b52b-d6266499c419": {
+    "role": "Application requirements notice",
+    "description": "Tells CPS short-application applicants that no additional items are required at present and to watch email and the portal for updates.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "3ffac16cc98e8a3b1a978e99d403134a8d39291ff74372042bb32bdcfc165b81"
+  },
+  "part_8d14cd9c-5ceb-42ec-9284-5dc5efa27cb5": {
+    "role": "Acknowledgement form action",
+    "description": "Provides the Preregistration Acknowledgement Form action with a short prompt to complete the form.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "73f8fff89c7ac08579d5821cdefb9dca1f97eb20f68787a8c91752ee152f5dfc"
+  },
+  "part_7d8cc279-4920-49a3-ac8f-a6ee86ef2899": {
+    "role": "Priority application form action",
+    "description": "Explains a multiple-enrollment-confirmation situation and links to a form for indicating the intended priority application.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "43836219c11963f39267d8fce62e83da42434dac3cc6097a1376d4ec8256167a"
+  },
+  "part_43ada4b5-1326-44ba-ad29-32bad37c18ac": {
+    "role": "Financial assistance document action",
+    "description": "Provides access to the offer of financial assistance with a view-and-download prompt. The linked document is supplied by Slate data.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "bf9d2f50d188913b169cccb7b03d4d08ab2c4a5070269d3f8b852ed8263e80ca"
+  },
+  "part_e0d2d69b-021d-414f-92c1-6dac775b1326": {
+    "role": "PAL document action",
+    "description": "Provides access to the Provincial Attestation Letter with a view-and-download prompt. This part links to the letter rather than determining PAL eligibility.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c1d0def07b5278cc66adc98315a1bcdb5a76729e6b6d10ccce506dafe3a11fe6"
+  },
+  "part_ee4db570-664f-4e68-800f-21e23c38e752": {
+    "role": "London offer document action",
+    "description": "Provides separate view and download actions for the London Unconditional Offer Letter.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "85e446b644b813746a0a92606f430a3798cfe7128b64f795eddfa42d04c7e75e"
+  },
+  "part_4b8331b7-e77e-427b-abd7-07eda55e6879": {
+    "role": "Registration plans form action",
+    "description": "Asks the committed student to report registration plans and links to the corresponding form.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "1154cb523b2d3c6a45303f0200fb675ab93f2d63ad68db2d74e0c6a27a9253dc"
+  },
+  "part_0b36c5a3-4762-4e4f-80aa-9d105d509387": {
+    "role": "Conditional decision letter actions",
+    "description": "Loops over unread and previously read decisions, displays decision-specific view and download actions, and changes a Deny label to Redirect for the PBA condition.",
+    "notes": [
+      "The exclusions in the audit name require the actual Slate visibility rule; they are not established by the description."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f1f7766d060176b600f6d09ec9dc4498ec595fb161c1a85adb6f377facb0bbdd"
+  },
+  "part_09820320-2f3f-46cd-83e3-531686e37833": {
+    "role": "London decision letter actions",
+    "description": "Loops over unread and read decision records. An Admit decision is presented as an offer to study, with London-specific view and download labels.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "cbbad6232996f320190a8de813927d6315d2fc41d9d51578574f0253d9a2c80e"
+  },
+  "part_7ebbab21-ada1-45b6-9983-1995e784218c": {
+    "role": "Award and acceptance letter actions",
+    "description": "Loops over decisions_award_poa to show letter view and download actions, tracks previously viewed wording, and conditionally inserts the POA tuition estimate note.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "8ffc7020b03ca9a783a139f47baa177cb80d56dd1e9466bec39c1969c6caa20f"
+  },
+  "part_d2da05e8-8784-49f6-ae0a-97075cb0f0cc": {
+    "role": "Scholarship letter actions",
+    "description": "Uses decisions_award_poa but labels the output as a Scholarship letter. It includes view and download actions and retains the conditional POA tuition note.",
+    "notes": [
+      "Confirm whether the retained POA-related branch is relevant to this School of Law variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "61a3e9597af3eefe3f974ea6b339d16d7856fb1a4c7a862958fba4c9e11df63e"
+  },
+  "part_1493d3ed-48e5-476e-83f9-8116c5bfe55d": {
+    "role": "London award and acceptance letter actions",
+    "description": "Loops over decisions_award_poa for the London variant, relabels Award as Scholarship, and supplies view and download actions with the conditional POA tuition estimate note.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "cad81665d0f5168e4d09336769d177b0396b3563d48e7ff0efe2157c0e4f06ac"
+  },
+  "part_905eaf9a-ebae-41ef-8971-a4fca980abc4": {
+    "role": "POA tuition estimate notice",
+    "description": "Explains that POA fees are estimates and includes timing and immigration-related statements about later fee changes.",
+    "notes": [
+      "Have the responsible team confirm that the policy and timing claims remain appropriate for 2027."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "54f74fc31c34754df2ccb95c48b27b331614ff798a69420e35113d8210b2a91f"
+  },
+  "part_7a1fd293-762e-4f2a-83a8-551044405acb": {
+    "role": "Dated event registration links",
+    "description": "Advertises School of Law Admitted Students Day on March 15 and Culture and Community Day on March 14, with registration links.",
+    "notes": [
+      "The inventory identifies the 24-25 cycle. Replace or retire dated event content after confirming the intended release events."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "243f1cbfdb87ae47268fdf6057acd3659e0519ee7c8117a8bc1870af7cde9313"
+  },
+  "part_830c15fb-cff4-4d97-820e-8744ed07e487": {
+    "role": "Dated event registration link",
+    "description": "Advertises a School of Law Admitted Students Day on April 2 and includes a registration action.",
+    "notes": [
+      "The inventory identifies the 24-25 cycle; confirm event details before reuse."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "29f78eb2c61068996effcede01232ab988fb3fcb5a1f054286182fdeaed39481"
+  },
+  "part_8dffcc79-6656-4af9-a044-ea8655dbfa5d": {
+    "role": "Dated event registration link",
+    "description": "Invites the applicant to Graduate Candidate Day and includes a February 3, 2025 registration deadline.",
+    "notes": [
+      "The deadline is historical for a 2027 release. Review or retire the block."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "176de5e23a6e38538eb43aebc06d45e2fb832f5ef815bedd0e320c75f43d0f16"
+  },
+  "part_f1689e6d-53b0-4840-96ab-ba2b41f4104e": {
+    "role": "Admitted student resource and access instructions",
+    "description": "Links to the on-campus LLM admitted student webpage and supplies shared access instructions in the applicant-facing copy.",
+    "notes": [
+      "The source includes a shared access password. Its value is intentionally not repeated in this guide. Confirm the access method, annual content and handling with the content owner."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "98401293363662cb9366bf695ca0e33e8d12d79fa4093e3284d315d44c365f72"
+  },
+  "part_c8f09e22-08ad-4268-9baa-edfb3954ca00": {
+    "role": "Application withdrawal form action",
+    "description": "Asks the applicant to review decision-pending applications and links to the Application Withdraw Form.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "829a5385bd23c92193eacf63cc3361b3bd4670fd339d12ca1e56e5764cf3ef40"
+  },
+  "part_94ff6bf4-1fd4-4c2a-a71d-d71e814249e3": {
+    "role": "Reapplication form action",
+    "description": "Invites the applicant to reapply for a future term and links to a reapplication form.",
+    "notes": [
+      "The eligibility named in the inventory must be confirmed from the actual Slate rule."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "b69923a284c59f7cd1b65377957ef9b948448c53030c5d4b3ccd3e85b601398f"
+  },
+  "part_1613068d-0f66-44ee-9563-19c334c0a9e5": {
+    "role": "Historical enrollment confirmation action",
+    "description": "Contains the older Confirm your Enrollment call to action, a conditional deposit deadline and copy asking the admitted student to reply and reserve a seat.",
+    "notes": [
+      "The OLD inventory label is a review signal; confirm retirement and the relationship to the current confirmation variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "3c4c2b98498cd062b23f65a22284fe8b0464e7cb7b4f3f48c737d4b27f973ff1"
+  },
+  "part_eb3895da-e14f-4d54-add5-34dd12651d7a": {
+    "role": "Dated international enrollment notice",
+    "description": "Encourages an early deposit and links to I-20 information and international student webinars. The inventory labels this as a Fall 25 notification.",
+    "notes": [
+      "Review the May 1 timing and cycle-specific guidance with the responsible team."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "22183a782809206d3cc242bf40b81f81ca8ce136e03c703e97147ca2e1e309eb"
+  },
+  "part_03ce89e4-6990-43e7-924e-abf5684029b6": {
+    "role": "Decision letter reminder",
+    "description": "Tells the applicant to review the current Admit Decision Letter through the link above.",
+    "notes": [
+      "Check that the relevant decision-letter action is present in the same scenario."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "9a126dcd77192558fb9fd2a54c237ab5a7f2e783683a17d33e293b397debc71f"
+  },
+  "part_f2de19f7-7a0c-4787-b5c4-2d2e1eb30994": {
+    "role": "Enrollment confirmation action",
+    "description": "Provides the current Confirm your Enrollment action, a conditional deposit deadline and different instructions depending on phd_admit_letter_update.",
+    "notes": [
+      "For the updated PhD letter branch, the copy asks the applicant to review the letter before responding to the offer."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "303116d86ab91630bc82a685811f0175c425451770346a471b7c672c559e03f6"
+  },
+  "part_9766bb51-c60e-4d66-b74c-e24833914ecf": {
+    "role": "Course registration link",
+    "description": "The current source says Register for Classes and links to course registration after account claiming. It is not a deposit-payment action.",
+    "notes": [
+      "The audit name Pay Deposit CTA does not match the current course-registration content. Resolve the inventory naming during handoff."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "2c25969e3e7d9fa82259ff826f0741f85d20a409a42af088d09e70706727d176"
+  },
+  "part_c75a267d-595c-4010-ae29-0606d123587c": {
+    "role": "PAL priority programme form action",
+    "description": "Provides a form action for changing the applicant PAL Priority Program.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "30078739ca548328792f553a089ed47d2a556e0409a8b51d664c4b57a89be014"
+  },
+  "part_e3ed28ad-a41c-4350-a58c-7930c582ba8f": {
+    "role": "Application checklist placeholder message",
+    "description": "Explains that the School of Law checklist will appear after the application completeness review and asks applicants to verify LSAC application and CAS report submission.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "208e7e94acf15eb98cfe44d77be8fdc9b6196e45e3d47801d978f5a1750628fe"
+  },
+  "part_82c8b452-ad95-43bc-a855-cd1531b50413": {
+    "role": "Student facing review comments",
+    "description": "Loops through sol_app_review and displays student_comments under the application processing team heading.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "06226a68c724ff2ced5f6f6d757a1c684a19c426a5cd9b54ac75f0777b6d3704"
+  },
+  "part_745508ad-68b7-402b-ba23-38ae87d345f5": {
+    "role": "Liquid driven requirements checklist",
+    "description": "Builds a School of Law pre-review requirements table for the application, CAS report and recommendation, with a conditional verified English language score item. Status markers depend on the corresponding Liquid flags.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "8eb700467fa1fa3371f0aa8a9297e88e1dc34b7b2b7915bd2ae7cc197650d8ee"
+  },
+  "part_d2ef2420-4148-42db-a1d6-dcea999cb83a": {
+    "role": "Payments widget editing placeholder",
+    "description": "Contains an Edit Payments Slate Module link rather than rendered applicant payment information.",
+    "notes": [
+      "Capture or configure the real payment widget for review. This exported markup is not a working payment experience."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ec6d7d99523dd5703314f4a3b5690f9138e447787d290981afe40060869107ea"
+  },
+  "part_db95594d-9baa-4b19-be86-3ce316ed0037": {
+    "role": "Application switching control",
+    "description": "Builds an application dropdown from apps and navigates through FW.Navigate when its selection changes. An inline jQuery block replaces the selected option label with the program value.",
+    "notes": [
+      "The inline program value is inserted into JavaScript directly through Liquid; verify correct rendering and quoting in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "e185baf991f7747ca60009077f6a816e4ecaf7e8639bd84c6a798b71000ec7fd"
+  },
+  "part_bd8ec5a9-5340-4439-9c44-3c575762ba91": {
+    "role": "Unsubmitted application reminder",
+    "description": "Warns that there are unsubmitted applications and links to Application Management so the applicant can finish them. Despite the inventory name, this source is a reminder rather than a selector control.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c95830281210caff42899b5a30963dcd3b5a0c288fae0163312fe0830c2db8e9"
+  },
+  "part_6abcc47c-dd82-4d74-92ed-b1d233e69035": {
+    "role": "Additional programme information",
+    "description": "Explains applying to multiple programmes, points applicants to Submit Request and the Add Programs form, and links to the graduate programmes website.",
+    "notes": [
+      "The source describes applying to 1-3 programmes; confirm that wording and the referenced navigation still match the current process."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "4f05d7f86e602096b4d4c4f11808ff1dfae3335a37b96dfd056816fb27e318f0"
+  },
+  "part_5087029b-6847-44a8-b81e-f118a046e6a9": {
+    "role": "Responsive photo and media block",
+    "description": "Provides the desktop photo section media without standalone body copy. Review its actual image and embed references and the surrounding layout.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a97828df8996b96d9fa167e652b844a9c2b1cec63517031c95ef66393e095b90"
+  },
+  "part_21ee0441-0d6b-4be9-8e28-8396fa7548f0": {
+    "role": "Responsive photo and media block",
+    "description": "Provides the mobile photo section media without standalone body copy. Validate the responsive variant in the complete view.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "39052e1ccf9f2fcd8aaf540680b38080e6bc2add1083f863d8c1cd48f09bcb94"
+  },
+  "part_7ccbca49-d1d8-4224-b650-7a2ad7597410": {
+    "role": "London pre offer media block",
+    "description": "Provides the London pre-offer photo or embedded media variant without standalone body copy.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "3b5d6d176ade956de997fd6058da995debc4151b3a97507fbba6d6b7d7ecaa8f"
+  },
+  "part_d027d5ba-bfdd-41eb-be71-605b78676301": {
+    "role": "London post offer media block",
+    "description": "Provides the London post-offer photo or embedded media variant without standalone body copy.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c73e9b3b2a8372c29e2948262132b57e21acb772f7841501828511065fa3429d"
+  },
+  "part_2dd69944-5553-456a-8b05-4c6903e6f2be": {
+    "role": "Slate payments widget placeholder",
+    "description": "Represents the audited Slate Payments widget, but the exported body contains only an editing link. Main View Javascript separately inserts an empty-payments message when the live part has no children.",
+    "notes": [
+      "Validate actual amounts, actions and the no-payments state in Slate; the placeholder is not a live payment widget."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a1b1e416b88168fa143d5b2110ab3337ec8b153719ba765969446549950f783b"
+  },
+  "part_9e0b1abb-7190-43d4-ba64-77cf6f637f92": {
+    "role": "Transfer credit form action",
+    "description": "The current source presents Graduate Transfer Credit Request and links to that form. It does not display a no-payment-due message.",
+    "notes": [
+      "The audit name Payment Due No Payment Due No Decision does not match the current source. Reconcile the inventory label."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "6cc55cc3b2b2b13f0d04de947cd3db8e3a3b890f3bf5e6bdc7c8dc398240ab72"
+  },
+  "part_ebe66ab1-6428-4475-9c52-24fb2cba584f": {
+    "role": "Canada deposit invoice message",
+    "description": "Explains that the Canadian deposit invoice will be emailed to the applicant Northeastern email address. It contains no payment control.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "af7e9a564223d8bf42ee42e49e42d0a8f32e9716dee378457878e7a24531100f"
+  },
+  "part_45b6d445-42b3-4e3a-a896-bdb01e1f6ee9": {
+    "role": "London deposit instructions",
+    "description": "Displays a Payments heading and directs the applicant to the offer letter for payment information. It contains no embedded payment form.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "2773b17154e9fae2811e5454a6d2344e779da17d25731d10a66c9afcaee88c79"
+  },
+  "part_98695587-8638-4898-8d83-998bc48404b0": {
+    "role": "Transfer credit form action",
+    "description": "Presents the Graduate Transfer Credit Request action for requesting credit from a previous institution.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a9d339067396820c08c0cc1680e63acf5f29e3de923ed45c55db3cdd0bd480de"
+  },
+  "part_d1c9c6f4-14e5-4a5d-aea7-c230428ba03e": {
+    "role": "Enrollment deposit payment action",
+    "description": "Displays payment_sum and payment_currency, conditionally includes payment_due_date, and links to the enrollment deposit payment action.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ef5ee31c7defa93930dc238e9f7361112955f7fbb570608beab9776c9167467f"
+  },
+  "part_2fde12d9-8fba-460f-8b76-70710cd5982e": {
+    "role": "Slate application fee payments widget",
+    "description": "The current export has no rendered applicant-facing body for this audited Payments part. The application-fee payment experience is supplied by Slate.",
+    "notes": [
+      "A captured rendering is needed for local appearance review; payment behavior requires live Slate validation."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "8161f250ff4d0437d463ba7548c4864e168ff931e22f003e9321385c0e8ca8c3"
+  },
+  "part_764f5a34-72af-4e4f-9cce-552e96323655": {
+    "role": "Decision letter actions",
+    "description": "Loops through unread and previously read decisions, with view and download actions for the resulting decision letters.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "989dce9f197074bc5b91b8155ae13070044fd7a36383bd8f3503ccb782be9b0d"
+  },
+  "part_aa4c436a-9e43-43bb-815b-601d56cc63d8": {
+    "role": "Rescinded decision letter actions",
+    "description": "Uses the rescinded-decision collections for letter view and download actions. The source retains a decisions_read condition around the previously viewed rescind loop.",
+    "notes": [
+      "Confirm the collection and condition pairing against the expected live rescind scenario."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "25d99cd7bdfd57ca5aec9958df47a56b075295790a400c6b35b1f65a6a6aa18d"
+  },
+  "part_f3083015-78a2-42b8-ad01-1c5a0f99c8cb": {
+    "role": "Canada study permit information link",
+    "description": "Links to Canada campus study permit next-step information from OGS. This is an information resource, not the status update form.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "4952888caefd4317b694d834413b29a1e1cdc3a8db0a38c9a82b18e74ad5d740"
+  },
+  "part_2a050344-3cb1-45f7-a01a-02681da35dc1": {
+    "role": "Study permit status update form action",
+    "description": "Asks the applicant to update OGS about a Canada study permit application and links to the status-update form.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "4c2e22c1e9a904a2c3fe324df35f581257f7e9fdc3971bcfe61f79f536533e37"
+  },
+  "part_ef837abc-bc5f-47db-9b01-23fee795d160": {
+    "role": "Study permit questionnaire action",
+    "description": "Links to the Canada Study Permit Questionnaire for reporting study permit status. It is a different form variant from the adjacent Canada Study Permit record.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "6341650cf7d359cb0ffa5608299c6fe4fc8f50083813aa699b23af0be62a5f17"
+  },
+  "part_85aab032-0381-4bef-b82c-338db85e6a23": {
+    "role": "SDS selection form action",
+    "description": "Links to a form for updating the applicant SDS selection.",
+    "notes": [
+      "Confirm whether this process and terminology still apply to the intended 2027 applicants."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "5fb19eff604902a83620a06a07f556d94772d8abb238c50fe06a1dde82b0f05b"
+  },
+  "part_60fad6f5-168f-4c78-873a-dfd381aca226": {
+    "role": "CPS resource link",
+    "description": "Links to CPS Husky Countdown as a resource for faculty connections, programme information, student life and networking.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "d625def3a2828a7f73a977cd246de1c94d9c3c15d249fe7b9ac693132410fb69"
+  },
+  "part_6fe08aaa-072f-4fa9-a1aa-06b1d803f3e1": {
+    "role": "FCE status introduction",
+    "description": "Introduces Foreign Credential Evaluation Status and tells the applicant to use the module to check progress and upload requested documents.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "2a7720c3361233083c7fd92e2f65a09c67ed868ebda5d9b20dd3c4b14e9e14b6"
+  },
+  "part_e4bdfe6b-e433-4765-9566-4da2c6ca1f4c": {
+    "role": "FCE completion message",
+    "description": "States that Foreign Credential Evaluation is complete and asks the applicant to monitor communications for future updates.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "7f151207af88221841ab6f7d32697dc1551e73d07a4e9f2e831b15cce11900c5"
+  },
+  "part_f91ac963-212b-4f7f-925e-b204103deced": {
+    "role": "Credential review notice",
+    "description": "Explains final credential review with separate US-bound and Canada-bound instructions, deposit-related timing and visa-document guidance.",
+    "notes": [
+      "Review process timing, policy wording and audience rules with the responsible team."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "38fd4a0f99b3d7419d65436b516f1803ad2db8cd369e7736974a7cdf4ee51202"
+  },
+  "part_71f1ece4-966d-461f-a69c-67eaba110e2e": {
+    "role": "Educational representative confirmation action",
+    "description": "Displays the London educational representative code from cp_code_london and links to a form for confirming the agent.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "650cb5e20c6339fb4f940410f4239d0723ae8a49659b2cf07bbfa9ad18ba86e8"
+  },
+  "part_4fdf01b4-8d5e-4fee-bf0f-87dccc42b4b6": {
+    "role": "Scholarship information link",
+    "description": "Provides a link to Northeastern scholarship guidelines.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "99e8d5c6811b023edddeadcd4125569c8ca03de9dacacf6b20cb1cb18012e80f"
+  },
+  "part_75fd82cd-0988-49cf-b068-8da0251f4794": {
+    "role": "Conditional English proficiency information",
+    "description": "Describes English language conditions for the non-Global Pathways variant and links to language requirements and Global Pathways information.",
+    "notes": [
+      "Have the responsible team review the conditions, visa-related statements and destinations for the intended audience."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "879f4793e7e2234212d5f503cad72039ab0423497a2bf5fafe58012b6ba06104"
+  },
+  "part_af1d3e3a-6c05-41cd-998f-d41ea9c1a3fb": {
+    "role": "Global Pathways English proficiency information",
+    "description": "Describes English language conditions and consequences in the Global Pathways variant, with a Global Pathways resource link.",
+    "notes": [
+      "Confirm current programme requirements and policy wording with the content owner."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "74fa0e43b3dd6fd60ba6fdcd7b9cca25ec837f38bda59a099338285d4659675d"
+  },
+  "part_5adcf777-b965-4a07-b86e-f3a7b348bcbe": {
+    "role": "Rendered Slate form",
+    "description": "Contains a rendered Missing SSN form with a Social Security Number field, explanatory copy and Save Progress behavior. Embedded Slate FormFiller and FW scripts initialize and submit or save the form.",
+    "notes": [
+      "The source documents a rendered form structure. Do not copy real field values into review materials; the guide lists field names, not applicant values."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "482aa22a3f681284f63a4f1abd793a9c5f36e96360dcfa8138f4f53b7452c5c1"
+  },
+  "part_cf758676-27db-4ad6-b91a-f0b683e0aa70": {
+    "role": "Slate video portfolio widget",
+    "description": "Introduces an approximately four-minute CPS application video used for English-language assessment. The portfolio recording or upload workflow itself is supplied by Slate.",
+    "notes": [
+      "Confirm the live instructions and recording experience; a static export does not establish a working video submission."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "7c215f897224dcad210cec82fe44462f8cddcf4d27716eb0d2ffb5310e5ac27d"
+  },
+  "part_b7471d09-e099-488e-9452-24ea6513b9cd": {
+    "role": "Scholarship consideration form action",
+    "description": "Links to the Global Learner Award Consideration form for applicants seeking additional financial support.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "0d71fa64943d1fbf9de5a36a65a6bb2d1686d7b673961eb58af1ba356d4fc899"
+  },
+  "part_28712cd8-e911-4f49-9b7b-f9b12da1ec4d": {
+    "role": "Historical Slate form placeholder",
+    "description": "Contains only an old self-service checklist form placeholder for the non-DMSB variant, not a rendered applicant form.",
+    "notes": [
+      "The inventory name marks this as old and inactive. Confirm retirement or continued need rather than inventing its form content."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "d271813e4b1b98d6757a005b52580bc829df8940834cb00cf044835639038ad7"
+  },
+  "part_95765b67-d072-475d-ac0c-d9a40dbe49cd": {
+    "role": "Historical Slate form placeholder",
+    "description": "Contains only an old DMSB self-service checklist form placeholder, not a rendered applicant form.",
+    "notes": [
+      "The inventory name marks this as old and inactive. Confirm retirement or continued need."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "0d974ce86a3dc43d4ab7fa12c46e9e77c711280c1660bed48b8aa851e867ef55"
+  },
+  "part_6cc51574-6fcf-48d7-96c0-d457ac50968f": {
+    "role": "Student facing transcript review comments",
+    "description": "Loops over postdeposit_app_review and displays student_comments under the transcript processing team heading.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "3fcfbc66e67a38242a0aa684fe2dd0d0ec380fd85b3c8b245e5b7afcb0ad9581"
+  },
+  "part_92af3041-16c7-4300-9f01-b09edc8f8fd0": {
+    "role": "Rendered enrollment tasks form",
+    "description": "Contains a rendered Next Steps to Enrollment form with task sections, save-progress controls, an accordion enhancement and embedded Slate conditional form logic.",
+    "notes": [
+      "The captured source includes scenario-specific true and false condition results. Those results are not a reusable description of all college rules; obtain the actual form configuration in Slate.",
+      "Inline scripts include the form embed message handler, FormFiller initialization, conditional prompts and submit/save hooks. Static previews disable them."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "3af98cd68805353d37389fcfb894536c192766f5a63d7dc3d872acbe6c58c7b5"
+  },
+  "part_dbf8698c-1f14-4611-a46b-d5431d07ccea": {
+    "role": "upGrad conditional admission notice",
+    "description": "Contains an upGrad notice describing an extension to conditional admittance and a transcript submission timeframe.",
+    "notes": [
+      "Confirm the relationship between the 30-day extension and the 60-day transcript wording with the responsible team."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "edf7cc55da14b8e03ae12ff1655c6da83c1c35dee97c44b3542f5d03ab284538"
+  },
+  "part_ce854d93-0446-4019-91ac-16c490f6a584": {
+    "role": "Conditional admission requirements notice",
+    "description": "Explains incomplete official admissions files and degree-conferral evidence. It uses additional_comments when available, otherwise supplies the default document instructions.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "774076a052def45f8de682e9e92ebdb40d6b340a2b380dda88d6c68da8fbe5e5"
+  },
+  "part_deee77c3-124f-43ca-8a01-7e79170f655c": {
+    "role": "London conditional offer requirements notice",
+    "description": "Explains the London conditional offer, degree-award evidence and processing time for completing the admissions file.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "874d102bea88ffd4da2ae078919aa20f98e42b4a43d9c89a742aa5cdb50e45df"
+  },
+  "part_7a0eb2af-b36b-4ea3-9273-4ef6269ee26d": {
+    "role": "Final admissions file review introduction",
+    "description": "Explains the final electronic academic-document review after deposit payment, says physical documents are not needed at that point, and links to the Admissions File Review Hub.",
+    "notes": [
+      "Confirm the current document handling process and hub destination with the responsible team."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "753aea89df87d7f44de01aa37e69d19e84383e98a10f9a41303eeeac0e14a8fd"
+  },
+  "part_f786ca40-9615-464f-bed6-382313d74985": {
+    "role": "FCE review status notice",
+    "description": "States that the application is complete and credentials are under Foreign Credential Evaluation, with a link to further status information.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "75961dde81967ad2bacfeeb4a747bb15d6c6b09f9ecb729a84a821b1a923a278"
+  },
+  "part_6d29ec50-4869-4275-b74f-7fb9aaf58dfe": {
+    "role": "Liquid driven post admission checklist",
+    "description": "Builds a post-admission checklist from individual status and date values, including offer response, deposit, official transcript, university account and other enrollment requirements.",
+    "notes": [
+      "Review each conditional row and its status/date data in representative Slate scenarios."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "0996abba62de319ac1811922cbedf6701c44239b9b48a94633fcbe350ee84303"
+  },
+  "part_e4b2f86b-269d-4917-b472-6e8ee62712dd": {
+    "role": "Test checklist and conditional admission copy",
+    "description": "Contains the test-only mobile checklist variant, conditional-admission guidance and a checklistitems table with status, item and received date columns.",
+    "notes": [
+      "The test-only label and mobile designation require a release decision and responsive review."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "bb0b493d0e6654c1145348ee59fc92b3a6049f604677e63de449c27915583dc9"
+  },
+  "part_517f70c6-ff8e-432d-b1e9-dd7d7a03f305": {
+    "role": "CASPA application materials message",
+    "description": "Explains that CASPA has verified the application materials and that the PA admissions team is reviewing them, with interview communications to follow.",
+    "notes": [
+      "Review the timing language for the applicable admissions cycle."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "388398c1e4d13b8db7535df2ec2cbd52317ffbb3a76279c2f5d2a7c4e7f96a80"
+  },
+  "part_d04244b8-01cc-4cb6-b08c-7937e4eace67": {
+    "role": "CAS application materials message",
+    "description": "Uses cas_name to identify the service receiving and verifying materials and explains subsequent Northeastern review.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a7e8c6b105a92d3b6fe975dcbc8bf54cbb80796c5f7561ba5848ff1b81e63a0f"
+  },
+  "part_bf3c6cdf-548b-4f6b-a12d-9651680cf7cb": {
+    "role": "Student facing application review comments",
+    "description": "Displays student_comments from several review collections, including standard, new, Bachelors Completion, transfer and School of Law reviews.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c600cf08f241aed0c66dfdcb115d0130192160fb183fe11b54418353b9ebfa53"
+  },
+  "part_66a40d80-3c2d-4b61-95b9-860df0d0d9be": {
+    "role": "London admissions comments",
+    "description": "Displays uk_portal_comments under an Important Message from the Admissions Team heading.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f1ec9acbdb443880032b5da56a27b25505836880b22b0af9356d94058feb4da4"
+  },
+  "part_5fe93c0a-3401-48e6-b44c-e2519bbb2738": {
+    "role": "London processing comments",
+    "description": "Loops over uk_app_review and displays portal_comments from the application processing team.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "867d0bf581ccecb4f7e161a107f5ea46f9f96f1c3ed8ab48e8fcab0df03e2642"
+  },
+  "part_09b9b91a-c8ec-4130-a0ba-d617716df95f": {
+    "role": "London offer next steps",
+    "description": "Provides links for campus visits, student finance, accommodation and offer acceptance after a London offer.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c2b3d2b183dd527b89088409384375608ea454b4b8494f4a1c62a9556ce5e3dc"
+  },
+  "part_e7bff210-75fe-4b0a-b6db-8945105a6ab4": {
+    "role": "London accepted offer next steps",
+    "description": "Lists next steps after accepting a London offer, including visa and student-loan links controlled by Liquid, key dates, enrollment consultation and student support.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "6845ffc47cf0893c79b24932547153079aa242fcdae15a98939d633ffa7226cf"
+  },
+  "part_eee94d92-fb79-4336-98c0-6efe9ae61459": {
+    "role": "London pre arrival checklist content",
+    "description": "Provides a London arrival and preparation checklist, including welcome materials, registration, inductions, welcome events, travel guidance and housing tasks.",
+    "notes": [
+      "Confirm all linked guides and mandatory-task wording for the release year."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "35b9e8a310eee144e8b0d19494f123e92dc7c4d1656b040b9180af49f97274d6"
+  },
+  "part_4c30be44-79f0-4ef9-a112-39ed23850100": {
+    "role": "Liquid driven application checklist",
+    "description": "Builds the desktop-and-mobile application checklist from checklistitems, recognizes Received and Waived states, and includes conditional transcript, test-score, recommendation and other instructions.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "cb31815e3cad48acf58e2900bb97e4b08116adac3c916d0b4bd2276b3dbad9d4"
+  },
+  "part_428f93ce-d24d-4e38-83f0-99bb8ed404ea": {
+    "role": "Liquid driven mobile application checklist",
+    "description": "Builds the mobile checklist variant from checklistitems and includes conditional official-document, recommender, military and assessment guidance.",
+    "notes": [
+      "Review differences from the combined desktop-and-mobile checklist rather than assuming the copies remain equivalent."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "87d53e5752f5df974c0844504a4c900c1f9c3f4310e5940af0a9d2500af125f7"
+  },
+  "part_5d6fe731-71dc-4aca-b688-03a9bcdff1ad": {
+    "role": "Slate checklist widget placeholder",
+    "description": "Represents the audited standard Checklist widget, but the export only contains a Checklist Module placeholder.",
+    "notes": [
+      "Capture the rendered Slate checklist for appearance review."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ba6cccd1b3b75b013905892306a3e04cd13e4556d8d6dac676b3f92b1935d78f"
+  },
+  "part_a00034d7-7b86-4b3e-a375-2b69678e4694": {
+    "role": "Military transcript information",
+    "description": "Explains the possible official military-document requirement and links to further checklist guidance.",
+    "notes": [
+      "The original wrapper includes a desktop visibility class. Check actual responsive behavior; audit inactivity does not itself hide a preview."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "5dc001b152b41757ad005f8746fa0d5d3acda18698054f1129d79c04ad49653c"
+  },
+  "part_d45a21dc-234e-44f6-aba7-78c23ba1fc0a": {
+    "role": "College welcome resource and applicant ID",
+    "description": "Links to the Bouve non-CAS admissions or welcome resource and explains how to reference the Liquid applicant ID when arranging official transcripts.",
+    "notes": [
+      "The programme or college variant is an inventory label; confirm visibility separately in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "fb8d8b3e044d5f2b091f18534d397f8794bfc6a3aec298fa3051b1a7cf7bd0ee"
+  },
+  "part_13bd8caf-ac47-499f-9440-cdfbe2463cf8": {
+    "role": "College welcome resource and applicant ID",
+    "description": "Links to the CAMD admissions or welcome resource and explains how to reference the Liquid applicant ID when arranging official transcripts.",
+    "notes": [
+      "The programme or college variant is an inventory label; confirm visibility separately in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "7daff78d7e7557c8aa28b0e9a6f411111a5546b631baed02caf45dd3928679d2"
+  },
+  "part_5320bb02-1d61-4b29-9605-b0e2c31f7d33": {
+    "role": "College welcome resource and applicant ID",
+    "description": "Links to the COE admissions or welcome resource and explains how to reference the Liquid applicant ID when arranging official transcripts.",
+    "notes": [
+      "The programme or college variant is an inventory label; confirm visibility separately in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "03b4690ff545af61094340bf373bf9e1f455e50ab8c5461f27e1e5cc6a5b076b"
+  },
+  "part_452e2878-a9e1-4d84-9327-8da0105ee005": {
+    "role": "College welcome resource and applicant ID",
+    "description": "Links to the COS admissions or welcome resource and explains how to reference the Liquid applicant ID when arranging official transcripts.",
+    "notes": [
+      "The programme or college variant is an inventory label; confirm visibility separately in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ce22ab7638e7b75e38fe08f7648d3df4366be124654da662d42f80996bee1877"
+  },
+  "part_acaa8a9b-c0f5-4701-b43e-1a20e089d252": {
+    "role": "College welcome resource and applicant ID",
+    "description": "Links to the CPS Bachelors Completion admissions or welcome resource and explains how to reference the Liquid applicant ID when arranging official transcripts.",
+    "notes": [
+      "The programme or college variant is an inventory label; confirm visibility separately in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "e37a11e40ef50b064adbcf3b12f096a880f0bb9d949fff9672a2eabc59df8d16"
+  },
+  "part_485b8d39-e4c2-4961-aa1f-b534a92b2d52": {
+    "role": "College welcome resource and applicant ID",
+    "description": "Links to the CPS Global Pathways admissions or welcome resource and explains how to reference the Liquid applicant ID when arranging official transcripts.",
+    "notes": [
+      "The programme or college variant is an inventory label; confirm visibility separately in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c0ff2cb6f56cb498fd2184c66b130094f56c714da8ded41d098b982cbe645432"
+  },
+  "part_5e71445c-a88a-4188-8b23-70eba33cbdfa": {
+    "role": "College welcome resource and applicant ID",
+    "description": "Links to the CPS outside Bachelors Completion and Global Pathways admissions or welcome resource and explains how to reference the Liquid applicant ID when arranging official transcripts.",
+    "notes": [
+      "The programme or college variant is an inventory label; confirm visibility separately in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "556780d3a8ff1593e3b066a03485dcde3aafa516a9d1e4383ba3aa8cf4db6eaa"
+  },
+  "part_72555385-c510-40ad-9e3d-1faadb0f57a0": {
+    "role": "College welcome resource and applicant ID",
+    "description": "Links to the Khoury ALIGN masters or certificate admissions or welcome resource and explains how to reference the Liquid applicant ID when arranging official transcripts.",
+    "notes": [
+      "The programme or college variant is an inventory label; confirm visibility separately in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "adb6105ab46de46f48e252e9800a013db70d33bbc6180f07c560657e6f7aebff"
+  },
+  "part_835b2a4f-4ceb-4536-9b98-43db795b23f6": {
+    "role": "College welcome resource and applicant ID",
+    "description": "Links to the Khoury non-ALIGN masters or certificate admissions or welcome resource and explains how to reference the Liquid applicant ID when arranging official transcripts.",
+    "notes": [
+      "The programme or college variant is an inventory label; confirm visibility separately in Slate."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "96c723365f38109edf40585125582c121587c4b80341b95bd4b7f270402ec704"
+  },
+  "part_5342b933-e809-4d90-974d-9d9a372c43df": {
+    "role": "CSSH welcome resource",
+    "description": "Links to the CSSH new graduate student welcome site for study preparation and contacts for billing, housing and student life.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "71a215c0fa9cd621ebfd8444624a76ef04fe1cb15de65453cda970d0a2b76708"
+  },
+  "part_87e0fea4-724a-42a5-9515-00650d0afdf1": {
+    "role": "DMSB welcome resource and applicant ID",
+    "description": "Introduces the DMSB admitted-candidate welcome hub and explains using the applicant ID to match official transcripts.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "10f583c715be97b8951b6de251e2631bd5fbbeb1b6a14bb1ff1ad4519fe183d8"
+  },
+  "part_bfea0545-19e9-4dff-a957-367dcd3cf023": {
+    "role": "DMSB programme welcome resource",
+    "description": "Contains the MSx STL-labelled DMSB welcome-hub variant and applicant-ID transcript instructions.",
+    "notes": [
+      "Check the exact linked destination against the general DMSB welcome variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f62b6f2dfb8fd13021b6818bc41c731f3fc0b2cc9130a531fe15e3eeb92c0c25"
+  },
+  "part_8103fc67-9d64-48b7-aa61-77d188ed5aa0": {
+    "role": "Slate materials uploader with instructions",
+    "description": "Explains uploading pending application checklist items and matching the document to its checklist-item name. It distinguishes applicant uploads from official transcripts, test scores and FCE document submission.",
+    "notes": [
+      "The audited Materials widget needs a live rendering to validate upload controls and accepted document handling."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "59ff329c5577f27a40a45f4fb63f540f14519c6000627ca977673d1003acf9e6"
+  },
+  "part_3c3ebd23-3be3-4b56-bbba-868f571bd872": {
+    "role": "Materials upload unavailable message",
+    "description": "Shows Upload Materials with a message that uploading is no longer available because the file is in final decision review. It is an unavailable-state notice, not an uploader.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "aef125f889e73e6d53676394d9eb0bd0a37d0b739d002eb2e2e82a1a7d1784e7"
+  },
+  "part_cf6009e1-4065-47ce-9f9d-fae0d8fd2123": {
+    "role": "Experiential learning resource links",
+    "description": "Describes experiential learning and co-op, links to college information using Liquid college data, and includes international work-permission resources.",
+    "notes": [
+      "The inventory identifies Fall 2026 and later; confirm ongoing relevance and the referenced resources for 2027."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "d2fabcd416ac92341373c5e82212535d76941c93edaae185193b7ed829cba215"
+  },
+  "part_d6c4d4f3-95d7-4911-800d-d1ddc30a90cc": {
+    "role": "Liquid driven application details",
+    "description": "Builds the pre-decision application details panel from term, degree, programme, concentration, campus, enrollment status and other Liquid data, with programme-specific labels and conditions.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "6722987475baebac5026fe3b05ebd68722ea518ee88756831293fcaa3132fb48"
+  },
+  "part_ab9b4108-c8d8-4816-aa5c-783272f89b95": {
+    "role": "Liquid driven application details",
+    "description": "Builds the post-decision details panel with primary-programme labeling, term, degree, programme, concentration, campus, modality, enrollment status and decision-status data.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "b3f7c4069b51d8b3d13dd22db7906bbea723993c4ba6af4353f0d07cddff04e3"
+  },
+  "part_afad1e50-fda3-4ac6-aa5d-af94787b6486": {
+    "role": "Global enrollment support resource",
+    "description": "Directs applicants to global representatives and multilingual counseling sessions for application and enrollment support.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "cd301e136a8b3a4efb4758b4e1ce24fc9eebaacd5b25b7396626422f1ce21d76"
+  },
+  "part_8743c0a5-043e-417a-b71d-01ebe1837cc4": {
+    "role": "Conditional college support resources",
+    "description": "Selects admissions and contact resources through college, programme and applicant-type Liquid branches, including London representative information when available.",
+    "notes": [
+      "Check every relevant branch and contact destination with its college owner. Static previews can show branches together."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c88fa963ed305536c5636f14f7430f846d448268fd0cf581b1d5764a5679d40d"
+  },
+  "part_ecf76b55-7c12-4ad4-aeb7-9517a172d8f8": {
+    "role": "Certificate to degree application action",
+    "description": "Links to the Certificate to Degree Application and tells the applicant to wait for programme-management instructions during the final certificate course.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ab5667ff385e8ae1571ed75ebe6bf4bc18bfe2043abccdc1384b60b73bda779f"
+  },
+  "part_94c7832f-a8ea-43c7-bfa1-8c576e91b8a2": {
+    "role": "Performance based matriculation action",
+    "description": "Links to the Matriculation Form and tells the applicant to wait for programme-management instructions during the second performance-based course.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "e22d4ddce0f7c921fe37d9a160d117c4c59786de461a59cb14d3570d82dbcfc7"
+  },
+  "part_ffac77af-80a7-455d-be8c-61f4dfda1df2": {
+    "role": "Diagnostic Liquid output",
+    "description": "Outputs the college_category Liquid value without supporting applicant-facing copy. This is diagnostic content.",
+    "notes": [
+      "Decide whether the diagnostic part should remain in the release."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c315d6137cbceed3cbc617e8cd5b7d2c28b664ff68c41fce7f63bf8cc41912bf"
+  },
+  "part_e7f197fe-0157-4823-ae63-a82139a75ee2": {
+    "role": "Galante certificate programme promotion",
+    "description": "Introduces the Galante Engineering Business Graduate Certificate, supplies Apply Today and Learn More links, and includes a programme contact.",
+    "notes": [
+      "Confirm the programme information and the audience rule indicated by the inventory label."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "56a9841937988f19d9e16f7ed254e04047645c96dd69c320aead539d95a0aecc"
+  },
+  "part_516aff62-8c02-434c-8639-fa69f3523d92": {
+    "role": "View behavior script",
+    "description": "On DOMContentLoaded, finds the original or mapped clone Payment Due part and inserts a Payments heading plus a no-payments-due message only when the part has no child elements.",
+    "notes": [
+      "The Visit Campus block and older checklist, decision, form, payment-link and application-switcher adjustments are retained inside block comments and do not execute.",
+      "This separate Javascript module contains retained legacy reference code. The current Footer markup does not embed this script."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a7f742c8cad341d9ba9530e475545564c1939f1fce3e853e2653ce108e2e1d39"
+  },
+  "part_dfe41bc1-2cc0-4778-a32d-ffa1f8531743": {
+    "role": "Enrollment overview and actions",
+    "description": "Displays an enrollment overview with deposit_status and deposit_deadline, followed by links for the accepted student survey and deadline extension. It does not itself implement a payment form.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "4729f42d139f02f9518e2fe3149b71531942d0d8ec3ac0e3a73f084fb42877f1"
+  },
+  "part_e9259ead-7c1c-4422-81fc-004443d6a34b": {
+    "role": "Rendered application selector",
+    "description": "Contains an application dropdown with rendered sample option labels and Slate navigation behavior. This is rendered source rather than an empty selector placeholder.",
+    "notes": [
+      "The captured labels and terms describe one rendering, not the final 2027 set of applicant choices."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "93052a3ce5c2059192fe1b44995479c8a08e318073323805c462bd12d4ca3276"
+  },
+  "part_b6ca4f02-158c-4a55-b4ab-efffebac58ee": {
+    "role": "Document setup and analytics",
+    "description": "Provides document metadata, loads the shared grad-admissions.js application and temporary module-review.js inspector, and initializes Google Tag Manager. This is infrastructure rather than applicant-facing copy.",
+    "notes": [
+      "This part is still named Javascript in the audit, but its proposed class is module-document-head and its contents act as a document head.",
+      "The active application and review scripts use timkloote.github.io review URLs. Production CDN replacements are recorded in LAUNCH comments; those comments do not load a second script.",
+      "Confirm the approved application asset URL and whether to retire the temporary review inspector at launch. The actual filename is grad-admissions.js, not grad-portal.js."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "2c1941a1457e6949715477895adb6abfc9dd6206181e557a9393cb7f0b86f713"
+  },
+  "part_145a815d-06e0-4c46-b249-2e8c470f9d17": {
+    "role": "Portal return link",
+    "description": "Provides a Return to Applicant Portal link from the current view.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "9388e02877dc38014452a714b1127349a97543bc369acafa6e5f51ffee393771"
+  },
+  "part_040c75bb-9217-4230-912e-ddd628dc1ae3": {
+    "role": "Portal return link",
+    "description": "Provides a Return to Applicant Portal link from the current view.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "7fce6e6c60ba4d1c7b38ea1bc31126911d28e4df841f5f664da2e3eaba330512"
+  },
+  "part_fa2fdd56-cf51-45a3-835d-d78ade39ee1a": {
+    "role": "FCE review status notice",
+    "description": "States that the application is complete and credentials are under Foreign Credential Evaluation, with a link to further information.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f111e795b64437d26bd307b4ddee78e856141bb8dae0222b4f0a8f12c810d41d"
+  },
+  "part_ab8227e0-bc6f-4a7a-940c-437a8dc731cb": {
+    "role": "FCE process introduction and applicant ID",
+    "description": "Explains the internal credential evaluation process, deposit and visa-document next steps, and displays the applicant ID used for matching documents.",
+    "notes": [
+      "Review the process and visa-related wording with the responsible content owner."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "d5a12ece62418aa16ff58afd6f0525560de4f4dd00d978d55ea36fb231700cf4"
+  },
+  "part_c8c8a955-6dd1-46a2-a6a9-e1f3b7fc9885": {
+    "role": "Layout divider",
+    "description": "Contains a horizontal rule separating sections of the FCE page. It provides layout structure rather than applicant instructions.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "248a54fcb47fa54198fb36c7e7577d481d11504d372978cfa24a0dfd4983b82c"
+  },
+  "part_71dcceab-78d9-4ff4-bb38-27b211218d35": {
+    "role": "Layout divider",
+    "description": "Contains a horizontal rule separating sections of the FCE page. It provides layout structure rather than applicant instructions.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "13ead055c893e5f6268d8e95b8e1d528c4545135dfc896c6554f6ede44097190"
+  },
+  "part_a2ba677e-5859-40f7-a610-acd323894e8c": {
+    "role": "Tracker status legend",
+    "description": "Explains the meaning of completed checkmarks, the red current-step marker and numbered upcoming steps for the FCE tracker.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f82f141268344413e987f96b3222bc03d4cf9ddf85af0c3ce5d7bfbcf6978393"
+  },
+  "part_f5cf6903-1124-4bcd-a8ae-8ecc6e6f1cb8": {
+    "role": "FCE tracker state",
+    "description": "Renders the four-stage tracker variant in its credentials submitted presentation. The associated message explains that materials are uploaded but not yet reviewed.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "0469f053e969d22610b5f07c22d8388afb36dbc1db3a797a3d8be46fccf92557"
+  },
+  "part_dbb8afa9-8c31-43d5-b025-4e1749b561fc": {
+    "role": "FCE tracker state",
+    "description": "Renders the four-stage tracker variant in its credentials processing presentation. The associated message explains that materials are being processed for review.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "258e241726288ec3a40f0928e1ba5475e1a77cd506ca80100bf30efd27e8ba60"
+  },
+  "part_2ffddbb1-31dc-4047-baab-d830c24df02b": {
+    "role": "FCE tracker state",
+    "description": "Renders the four-stage tracker variant in its credentials under review presentation. The associated message explains that credentials are under review.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "190fcff2ab97f1e607d5b426d9d4599d1f598eb4d12c1496c69fe8c72e8b11a4"
+  },
+  "part_400b086d-a6c2-49fb-824d-907c828b79ea": {
+    "role": "FCE tracker state",
+    "description": "Renders the four-stage tracker variant in its credentials finalized presentation. The associated message explains that evaluation is complete.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "d928ad32eb4e2dd77754d157fe572d5afec152253587f910c7744ade27e02996"
+  },
+  "part_706c3dbd-e54c-4d0a-acc6-a5d6e6898032": {
+    "role": "FCE tracker state",
+    "description": "Renders the four-stage tracker variant in its inactive state presentation. The associated message explains that there is no active future-term application for a college requiring FCE.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "e0a91506765826f9b9d9fcb41782e9acf07a863e434967509cfd5edd14c8207b"
+  },
+  "part_614427ec-2019-4096-8ce3-d855f49322f4": {
+    "role": "FCE tracker state",
+    "description": "Renders the five-stage action-needed tracker variant in its credentials reviewed and action needed presentation. The associated message explains that the applicant must review the requested action below.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c3be56f3995d21f878c94379863b37602f73451762c116d417d29b56fa2e3dc4"
+  },
+  "part_c00517b2-63b3-4015-9dac-10ed4545086c": {
+    "role": "FCE tracker state",
+    "description": "Renders the five-stage action-needed tracker variant in its credentials processing presentation. The associated message explains that materials are being processed for review.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "bec6f93c20f39c2a7d7b7c43ac46ecc67726a443e8ef24b10ad9782203ddb3d9"
+  },
+  "part_dab4c05b-0f46-4e3b-be7e-38fe3b0ddbdd": {
+    "role": "FCE tracker state",
+    "description": "Renders the five-stage action-needed tracker variant in its credentials under review presentation. The associated message explains that credentials are under review.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "662b72a5922d11d967c129754ddb4d88d1a1f3e6932b1f2d16424048aaa5b4d1"
+  },
+  "part_ad3b6ca6-41c9-4030-9ac0-47fbc7feae9e": {
+    "role": "FCE tracker state",
+    "description": "Renders the five-stage action-needed tracker variant in its credentials finalized presentation. The associated message explains that evaluation is complete.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "177827e2ab3085d607f9f5deb8a5ca4368f0562c5b924d0b9f237170014d335d"
+  },
+  "part_65cf7668-6e84-4b63-8013-517dccf8ff14": {
+    "role": "FCE tracker state",
+    "description": "Renders the five-stage action-needed tracker variant in its inactive state presentation. The associated message explains that there is no active future-term application for a college requiring FCE.",
+    "notes": [
+      "The stage is represented by the selected module markup; confirm which Slate scenario selects this variant."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "feece36c89af407aa22afdfe0bf994ff80863946d93865a7c2ead45b2d3b08cb"
+  },
+  "part_36e25b67-2388-429e-8cdf-333311fbce05": {
+    "role": "Layout spacer",
+    "description": "Contains spacing markup between FCE content sections, with no substantive applicant-facing copy.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "cc7fdc3022220983b17a5fc2f42651e1d55a7d17364973bf4a96c53b3eb1d3d1"
+  },
+  "part_75880a6f-e449-4204-930f-5f2fedab96e1": {
+    "role": "FAQ resource links",
+    "description": "Lists frequent questions about FCE documents and an incomplete checklist, with links for further guidance.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "cf58ae7bdc647172711ef3df360e234c5c51fab8d8acf9aedff4f481d2a7d97a"
+  },
+  "part_ae6ccc65-b882-4d06-b33a-ad8a313792b4": {
+    "role": "Liquid driven requested materials list",
+    "description": "Loops through fce_checklist_flags to display the names and flags of additional materials requested.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "1a26b5214de27f68e4b92a680a9d54b5127179f1db255e7b5e4eb5a1d7aa0545"
+  },
+  "part_096d33b2-4df5-4718-86cb-e1fc6a68e495": {
+    "role": "FCE processing comments",
+    "description": "Displays other FCE requirements and student-facing comments from current and old checklist collections, with conditional detail rows.",
+    "notes": [
+      "Review whether the old and current data collections can duplicate messages in the live scenario."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "28113a2fa158177c22727dd388914a6e5243c3c492ad09a96fe8ed8e0f0509f5"
+  },
+  "part_f25a9015-2eab-42b3-90bc-d2128fcc8b50": {
+    "role": "FCE upload processing notice",
+    "description": "Explains processing delays, the meaning of resubmit and Pending Review of Foreign Credential Materials after an updated document is uploaded.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "64af556fcbe8b01823f175c3e3cbefa0f68d62dd3721b050488f42dabb720639"
+  },
+  "part_483d8f66-ee83-4087-a86a-deed4df54016": {
+    "role": "Slate checklist by section widget",
+    "description": "The audited Checklist By Section part has no rendered checklist body in the current export. Slate supplies the FCE section widget.",
+    "notes": [
+      "A rendered capture is needed for local appearance review."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "4ea70ac9967f3b424ecb94444598e8bdd9afc1d8d9d764002188712e37f122bf"
+  },
+  "part_2ec5856b-a01a-4549-adeb-e55cbc26f6fd": {
+    "role": "Dated maintenance notice",
+    "description": "Displays a routine maintenance message for Thursday June 12 through Monday June 16 and directs applicants to upload under FCE Material Document.",
+    "notes": [
+      "Confirm the intended year and retirement plan; this temporary notice should not be assumed appropriate for the 2027 release."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "b2cae106462a71716375b579b61d0fd8e0af04642e113662cb133e71495f0529"
+  },
+  "part_62ab62e5-0524-49a2-9924-65d2bd729505": {
+    "role": "Slate materials uploader widget",
+    "description": "The audited Materials uploader has no rendered body in the current export. Slate supplies the actual upload interface.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "6cf5728f6704ec3ba8998518607d881145d66c82f07655c959e7eb0eb509457b"
+  },
+  "part_f987738a-63c8-455e-a77d-6592e9f82b3a": {
+    "role": "Conditional information resources",
+    "description": "Provides graduate programme, campus, college, experiential learning, financial, registrar and OGS links, with conditional Canada and international-student information.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "65584b3a42f1ca48bfee3a31076f615da4a5284d3e3b69226d215229812f8efc"
+  },
+  "part_3f2442e6-56d0-4f2a-bfbb-62a534a2d6f6": {
+    "role": "Liquid driven admissions letters table",
+    "description": "Loops through decisionletters and presents letter status, subject and date. It only creates a letter link when letters.url is available.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "4512387b0c20f859dc6f98433c8ef10cb70a971542b487213ea84dd846fef09a"
+  },
+  "part_cb2fc8e1-c1ee-4760-bf18-5edfc35aae2e": {
+    "role": "Dynamic offer response form loader",
+    "description": "Displays a Reply to Offer of Admissions heading and Loading container, then constructs and inserts an external form embed script using a fixed form ID and the page query string.",
+    "notes": [
+      "The constructed embed URL begins https:///register/ with no hostname in the source. Confirm and repair the intended form host before release; the guide records the source rather than assuming a working endpoint."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a04a6fb9b19e8694b8eed11e358200b1f34021904b5fa6310eb27f219a69a9d7"
+  },
+  "part_c7a0422a-9d72-4d15-9381-7e0482476e6e": {
+    "role": "Slate form checklist widget",
+    "description": "The audited Form Checklist part has no rendered form checklist body in the current export. Slate supplies the admitted-forms checklist.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "0ffcfc69ff42fe9f3b654d84a0f2c6e19dd90e5cbe460141877fffc147db43ee"
+  },
+  "part_0a68edc0-af9c-4690-926c-530ad50ff3fe": {
+    "role": "Slate decisions widget",
+    "description": "The audited Decisions part has no rendered decision body in the current export. Its Decision Not Received name does not establish its actual visibility rule.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "db5ac10aee95ebfcda389e88757e4c5c00394e4fb26f85dab6076c11cd0516c2"
+  },
+  "part_eeebc69f-cddd-4d6a-911a-c944987cfd0e": {
+    "role": "Admissions letters navigation",
+    "description": "Links to the letters view so the applicant can view decision letters.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f246d63689dc632c18d200ac55f8d754c865ca78bac532ae1b37c95deaf6ed6e"
+  },
+  "part_2966946b-3cb6-4c81-bb73-9fad71ffffe6": {
+    "role": "Materials navigation",
+    "description": "Links to Materials and Checklist for file updates.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a29f2642263f7262f6f8495fee8c8f1c83909f10952a8907fbdc8e52e9b5c4b8"
+  },
+  "part_9d3e0c78-1768-40ec-9673-b84d04cd0fae": {
+    "role": "Additional programme form navigation",
+    "description": "Provides Add Programs Request with a prompt to add 1-3 programmes for consideration.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "cb7830995e471cf2033e986c045cae835482920ee11204a42e655fbc0ec45541"
+  },
+  "part_cc56462b-cdb5-485d-a75c-c0a8b5fe44aa": {
+    "role": "Requests navigation",
+    "description": "Links to Request Options so the applicant can make a request.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "b5c8fd83184c5fa330d5dd9ff0c0489796d3c0e6e70e96006b0d6e87c5549df8"
+  },
+  "part_4c93cd84-1d40-420b-bec6-73b8cbada2ab": {
+    "role": "Enrollment navigation",
+    "description": "Links to the Enrollment Module to indicate the applicant decision.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "44fd4eb09f52c3f34e772f8c1615dc09c2d5b0904239cb827ddca97a8a3149d4"
+  },
+  "part_10cedf97-0a98-42ef-8cb1-a03dba428f11": {
+    "role": "Support navigation",
+    "description": "Links to support resources for answers and contact information.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "10843b5c9af3f249713ef7d895818cb0c088d1d8b62c54de1d6b8c9ccaff6794"
+  },
+  "part_b7660575-3aeb-4dae-9cb9-a5842c5fb1b5": {
+    "role": "Information navigation",
+    "description": "Links to useful information webpages.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "b12bf06c53617297e2c15cc098b298fb9f261a08224e5f059fba8aab8ac77042"
+  },
+  "part_75773325-8a49-4f8d-91e8-5a59e98b0afc": {
+    "role": "Information navigation",
+    "description": "Contains a second Information navigation record with the same visible Review useful webpages prompt. Keep its part ID distinct from the other Information record.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "145d538cc2f02149c371cb7857fc9958e58b73b0db9af6c343675a1f24b2d7d7"
+  },
+  "part_34e19cac-f0a8-4d7f-b223-9c522897516e": {
+    "role": "Support request form action",
+    "description": "Provides Submit a Request for viewing support options and submitting an application request.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "898d4c40a8c93c70d49031f46b0af314c16b7baaf4e43f34f1e2d3fa2ba055a5"
+  },
+  "part_74726e8b-6de7-47ed-88e1-71b1551dcedd": {
+    "role": "Application withdrawal form action",
+    "description": "Provides Withdraw my application for reporting that the applicant is no longer interested.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "301797edf4772df504cc17b596f2d26c3ad014705316e9dc342fe6dcc7aa2001"
+  },
+  "part_b46ccc68-57f1-4e98-8881-fd81932fb1cd": {
+    "role": "Personal information form action",
+    "description": "Provides Update my information for changing personal details.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "1f3c6f64d71cb43b46971f4e01ce5922b6fa8ce00780fce674b5f55959e9fcc5"
+  },
+  "part_ac942727-1ed9-4cbf-88b5-8eee66877b5a": {
+    "role": "Test score inquiry form action",
+    "description": "Provides the Verified Test Score Inquiry action.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ff0d240cac28b2eb378a3ee3e0bec41273df2610f5ec644b5b6b0c8fc3dc5232"
+  },
+  "part_39c42061-8184-4e74-9294-5602b9ec940a": {
+    "role": "Transcript inquiry form action",
+    "description": "Provides the Official Transcript Inquiry action.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "374ece76f5f2cff6f95d4858cad46aba587d4b25a8bdc47b06633e07b49b2e44"
+  },
+  "part_3180786d-4bc4-4133-903e-05b2ff6ea846": {
+    "role": "Offer decline form action",
+    "description": "Provides the Decline my offer action for the inventory-labelled PBA variant.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "7b3fc90da4da4e4e42e2950aeaa98af7557e69492f32d86f6355d84d6356bc57"
+  },
+  "part_655517af-c7f9-435b-89f2-297da74f9b3a": {
+    "role": "Application information form action",
+    "description": "Provides Change my application information for programme, concentration, entry term or campus preference changes.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "3c39cacb70e03738fd71953440283e8cdf84d254bf0f9f2ea661883735872bbd"
+  },
+  "part_e40697ea-0be1-44b5-a66e-b23dc8739855": {
+    "role": "Deferral form action",
+    "description": "Provides Defer My Acceptance for requesting a future term.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "b4b6a044c58cc9466576502365af548589bc091c605062267f45cbca29087b5e"
+  },
+  "part_9980df84-c974-465e-9b8f-78b57170a878": {
+    "role": "Competing offer form action",
+    "description": "Provides Report a Competing Offer for reporting another university offer.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "e2eab4085ff3758be19b512829567f4d5082b12bc1b42cd7febd80e516407419"
+  },
+  "part_6b671956-8ea5-410c-b94c-cceeaccab76e": {
+    "role": "Decline or withdrawal survey action",
+    "description": "Provides Submit Decline or Withdraw Survey for feedback about the admissions experience.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "f7f8d73473941b0141faa6eb3397f617bf3f843a40c6a2f92fe624cb288957f8"
+  },
+  "part_17aab61d-d521-44b0-b658-b6f35f8b52a7": {
+    "role": "Acceptance survey action",
+    "description": "Provides Submit Acceptance Survey for feedback about the admissions experience.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "bf2cf9a3869d6d66dff9227a87cbcedb7286cf1acf01225dc6ccff17edf4dc79"
+  },
+  "part_45a0a61b-84af-4743-9c0f-13be7f04a167": {
+    "role": "Additional programmes form action",
+    "description": "Provides Add Programs Request for adding 1-3 programmes to the applicant account.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "c9a034c87b96fdb07ab8d1e30387fd4bbdddc869b5a4d47c7b20b2fc19c51b1c"
+  },
+  "part_b50b2f9e-84b1-40cf-99ff-e1801cf3ea29": {
+    "role": "Additional programme form action",
+    "description": "Provides the Bachelors Completion variant of Add Program Request, with a singular additional-programme prompt.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "37c33a2c611583287f73f50518816bc78204102695d471ba86c9716cc7f0cada"
+  },
+  "part_b8f2b3d9-1ab3-471d-b718-ae1ccfef614d": {
+    "role": "Additional programmes form action",
+    "description": "Contains another Add Programs Request record for adding 1-3 programmes. Keep this part ID distinct from the earlier matching action.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "ff7eef6b0417df1a2d8105d9dd0027a2325dc7a37bfdbb54932f4b8ab28832e3"
+  },
+  "part_53178a51-a294-47ca-b5aa-3ddead8a323a": {
+    "role": "Unsubmitted application welcome",
+    "description": "Thanks the applicant for starting an application, explains that portal resources are intended for submitted applications, and asks them to choose a submitted application from the dropdown.",
+    "notes": [
+      "The dropdown is not contained in this module body; check the view shell or separate selector configuration."
+    ],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a2909516b0356bb32aaadf40800129688c7d7785929f0b367a1468918a85f5d8"
+  },
+  "part_d3d805c8-16a2-45fd-b65d-c3ecfd6e8937": {
+    "role": "Slate application selector widget",
+    "description": "The audited Application Selector part has no rendered selector in the current export. Slate supplies the live application-switching control.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "a66cd6bb764f8f472305dadd7a56e4df3d96963b88fc3a3f7e73eed4ab9952bf"
+  },
+  "part_8877aec9-c0c2-412a-920a-26f8fd9c44ab": {
+    "role": "Liquid driven application checklist",
+    "description": "Builds the mobile-labelled Materials and Checklist table from checklistitems with status, item and received-date columns, plus conditional recommendation-reminder and English-score guidance.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "70f0315422f20bceb78299bc4fc87c692813cc4dda299ae7688c7b605c784f54"
+  },
+  "part_c36877ad-b214-4d81-beba-7a12963e59b1": {
+    "role": "Liquid driven application checklist",
+    "description": "Builds the table-only Materials and Checklist table from checklistitems with status, item and received-date columns, plus conditional recommendation-reminder and English-score guidance.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "7a5b6ae600f0dbb63f85b9d86249f1755700027c270c49eca8d4c89abd7f79af"
+  },
+  "part_fd0bf798-010e-4727-8ded-2bdd55db1131": {
+    "role": "Slate materials uploader with instructions",
+    "description": "Explains selecting a requested document type and uploading a Word document, PDF or scanned image, with a link for checklist questions. The upload controls themselves are supplied by Slate.",
+    "notes": [],
+    "reviewedOn": "2026-11-23",
+    "sourceSha256": "91679bbe009e42b58bdb182e5b4feabd34bf2109ebc008748468cbeaea8e11e9"
+  }
+}

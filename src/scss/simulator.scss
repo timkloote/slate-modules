@@ -54,6 +54,11 @@ iframe[data-width=mobile] { width: 390px; max-width: 100%; }
 /* Individual module comparisons stay outside the two preview style environments. */
 .sim-bar nav { display: flex; gap: 1.5rem; }
 .module-library { display: grid; grid-template-columns: 300px minmax(0, 1fr); }
+.module-demo-picker { margin: 1rem 0; padding: 1rem; background: white; border: 1px solid #cbd2d8; }
+.module-demo-picker label { display: block; font-weight: 600; margin-bottom: .5rem; }
+.module-demo-picker select { width: 100%; }
+.module-demos .module-comparison { grid-template-columns: minmax(0, 1fr); }
+.module-demos .module-version:last-child { grid-row: 1; }
 .module-browser { padding: 1.25rem; background: white; border-right: 1px solid #cbd2d8; height: calc(100dvh - 64px); position: sticky; top: 0; overflow: auto; }
 .module-browser h1 { font-size: 1.5rem; }
 .module-browser label { display: block; font-size: .875rem; font-weight: 600; margin-top: 1rem; }

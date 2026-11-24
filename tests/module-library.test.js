@@ -6,6 +6,7 @@ import { catalogModules, componentClasses, filterModules, relatedModules } from 
 import { initModulePreview, moduleVisibilityNote } from '../src/js/module-preview.js';
 import { initModuleLibrary, statusBadge } from '../src/js/module-library.js';
 import libraryPage from '../src/modules-index.11ty.js';
+import demosPage from '../src/module-demos.11ty.js';
 import previewPage from '../src/module-preview.11ty.js';
 import { portalStylesheets } from '../src/js/portal-styles.js';
 
@@ -88,8 +89,8 @@ test('module preview preserves inert form markup and gives explicit missing-widg
   assert.match(missing.document.querySelector('.part').textContent, /rendered markup is not available/);
 });
 
-test('library deep links, search, next navigation, related links, code, and width controls work together', async () => {
-  const { document, Event } = parseHTML(libraryPage());
+for (const page of [libraryPage, demosPage]) test(`${page === demosPage ? 'demos' : 'library'} deep links, search, navigation, and preview controls work together`, async () => {
+  const { document, Event } = parseHTML(page());
   for (const select of document.querySelectorAll('select')) {
     let value = select.querySelector('option')?.value || '';
     Object.defineProperty(select, 'value', { get: () => value, set: next => { value = [...select.options].some(option => option.value === next) ? next : ''; } });
@@ -120,6 +121,15 @@ test('library deep links, search, next navigation, related links, code, and widt
     assert.ok(get('catalog-list').querySelectorAll('a').length > 1);
     get('module-next').click();
     assert.notEqual(get('module-title').textContent, selected.name);
+    if (get('module-variant')) {
+      const picker = get('module-variant');
+      assert.ok(picker.options.length > 1);
+      const variant = picker.options[1].value;
+      picker.value = variant;
+      picker.dispatchEvent(new Event('change'));
+      assert.equal(get('module-identity').textContent, variant);
+      assert.match(get('modern-preview').src, new RegExp(variant));
+    }
     const related = get('related-modules').querySelector('a');
     const target = related.dataset.part;
     related.click();

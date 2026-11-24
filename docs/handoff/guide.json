@@ -1,0 +1,196 @@
+{
+  "title": "Slate portal handoff guide",
+  "release": "2027",
+  "updated": "2026-11-23",
+  "status": "Release preparation",
+  "intro": "A practical reference for the Northeastern graduate admissions portal. Find a component, understand where it appears, and follow a consistent process for changes and review.",
+  "sections": [
+    {
+      "id": "start",
+      "title": "Start here",
+      "eyebrow": "The essentials",
+      "summary": "Understand the portal before making a change.",
+      "articles": [
+        {
+          "id": "scope",
+          "title": "What this guide covers",
+          "body": [
+            "This guide documents the portal implementation in this repository: audited modules, component classes, portal views, preview tools, and the handoff process for the 2027 release.",
+            "Use module IDs to identify the exact part you are discussing. Similar names and shared component classes can occur across multiple views. An audit status records inventory state; it does not establish which applicants can see the module."
+          ],
+          "source": "src/simulator/audit.json"
+        },
+        {
+          "id": "concepts",
+          "title": "Views modules and components",
+          "body": [
+            "A view is a portal page containing ordered Slate parts. A module is an individual audited part with a name, type, status, and stable part ID. A component class groups modules that share a design treatment.",
+            "Modules in the same component family are related implementations. They are not guaranteed to share content, filters, or behavior. Review the exact module before reusing it."
+          ],
+          "source": "scripts/simulator.js; src/js/module-catalog.js"
+        },
+        {
+          "id": "authority",
+          "title": "How to read the evidence",
+          "body": [
+            "Inventory facts come from the local audit. Component membership comes from proposed wrapper classes. Source availability and capture requirements are calculated from repository files at build time.",
+            "Filter rules, applicant eligibility, live data, and release approval require confirmation in Slate. The local preview does not evaluate Liquid conditions or prove that a module will appear for a particular applicant. This is project documentation, not Technolutions platform documentation."
+          ],
+          "source": "scripts/simulator.js; src/js/module-preview.js"
+        },
+        {
+          "id": "module-records",
+          "title": "Read the module descriptions",
+          "body": [
+            "Every audited module has a plain-language description and a source-based implementation role. The original Slate type is kept separately: a Static Content part may contain document setup, an embed loader, a footer or executable behavior rather than ordinary copy.",
+            "Open Source details and dependencies for literal script and stylesheet references, reviewed inline behavior, event handlers, links, media, form fields and Liquid values and logic. Historical originals and HTML-commented launch references are separated from current script tags. The guide does not execute code or fetch these resources.",
+            "Description review dates and source hashes identify the reviewed version. If modern source changes, the guide flags the description for another review. Source review does not establish live Slate behavior or replace the missing visibility filters."
+          ],
+          "source": "docs/handoff/modules.json; docs/handoff/scripts.json; scripts/handoff-module-details.js"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Make a change",
+      "eyebrow": "A repeatable workflow",
+      "summary": "Identify the part, review the change, and record the result.",
+      "articles": [
+        {
+          "id": "find-module",
+          "title": "Find the exact module",
+          "body": [
+            "Start with the view and module name in the directory below. Copy the stable part ID into the feedback or change request. Open Module demos to inspect the module and switch between related variants.",
+            "Use Module library for modern and legacy source comparison. Use the view simulator to review the surrounding page layout. An individual preview may lack ancestor markup or a conditional legacy style dependency."
+          ],
+          "source": "src/modules-index.11ty.js; src/module-demos.11ty.js"
+        },
+        {
+          "id": "edit-source",
+          "title": "Edit and rebuild",
+          "body": [
+            "Use the modern source path shown for the module. Source filenames retain their original numbering even when audit names or ordering change. Historical originals live under src/legacy/modules and should remain available for comparison.",
+            "Run npm run build to regenerate the portal CSS and local previews. The production CSS is dist/css/grad-admissions.css; the production application script is dist/js/grad-admissions.js. The script also imports applicant-id.js relative to its deployed location. Confirm deployed asset URLs in Slate."
+          ],
+          "source": "eleventy.config.js; scripts/simulator.js; src/js/grad-admissions.js"
+        },
+        {
+          "id": "script-locations",
+          "title": "Where the portal scripts live",
+          "body": [
+            "Document Head loads grad-admissions.js and the temporary module-review.js inspector from review URLs. Production replacements are recorded in LAUNCH comments; replace the active source URLs at launch rather than adding duplicate scripts. The FCE Javascript part also serves this document-head role despite its audit name.",
+            "The repository implementation of grad-admissions.js handles portal column grouping, navigation and applicant-ID enhancement. It dynamically imports applicant-id.js and loads the Northeastern global-elements and kernl-ui libraries. Review those deployed dependencies alongside the main application asset.",
+            "Current Footer modules contain markup, not embedded script tags. They retain a NUGlobalElements.trustarc() declarative binding. Their historical DOM originals contained scripts, so the legacy name can be misleading.",
+            "The separate Javascript modules retain view-specific behavior and commented legacy reference code. Main View inserts the empty-payment message when its payment part has no child elements. Enrollment, Information, Letters, Options, Transactions and Materials/Checklist scripts prepend Visit Campus copy when the event widget exists. Legacy adjustments inside block comments do not execute."
+          ],
+          "source": "src/modules/main-view/01-styles.html; src/modules/main-view/132-dom.html; src/modules/main-view/133-scripts.html; src/modules/information/05-scripts.html; src/modules/fce-evaluation-status/02-scripts.html; src/js/grad-admissions.js; src/js/applicant-id.js"
+        },
+        {
+          "id": "wrapper-classes",
+          "title": "Keep classes on the Slate part wrapper",
+          "body": [
+            "Apply the proposed classes to the outer Slate .part wrapper. col-left and col-right identify adjacent groups that the application script organizes into independent columns. Full-width and unassigned parts separate those groups.",
+            "The shared layout uses a 2 to 1 column split and stacks below 768px. Navigation uses a separate 1024px mobile breakpoint. Validate both boundaries when changes affect layout or navigation. Parts inserted after application startup are not automatically regrouped."
+          ],
+          "source": "src/js/grad-admissions.js; src/scss/modules.scss"
+        },
+        {
+          "id": "review-feedback",
+          "title": "Give actionable feedback",
+          "body": [
+            "Include the view, module name, stable part ID, preview link, viewport width, observed result, and expected result. For visibility issues, also include the applicant scenario and the relevant Slate filter rule when available.",
+            "For a cloned portal, record the actual clone ID as well. Review aliases map known clone IDs to original inventory IDs; they do not rewrite the live DOM. Never infer an original identity from position or similar CSS classes."
+          ],
+          "source": "src/js/module-review.js; src/simulator/module-review-aliases.json"
+        }
+      ]
+    },
+    {
+      "id": "preview",
+      "title": "Understand previews",
+      "eyebrow": "Read the result correctly",
+      "summary": "Separate visual review from live Slate validation.",
+      "articles": [
+        {
+          "id": "hidden",
+          "title": "When a module appears blank",
+          "body": [
+            "First check the module type and preview message. Styles, scripts, hidden fields, and document head modules may have no visible content. A live widget may require a captured rendering before a useful local preview is possible.",
+            "Then check responsive classes and preview width. Desktop or mobile rules can hide a part at the current width. The individual preview reports CSS hiding and offers a matching width where it can identify one. Turning off a simulator selection or seeing an inactive audit status is different from a live Slate visibility filter."
+          ],
+          "source": "src/js/module-preview.js"
+        },
+        {
+          "id": "liquid",
+          "title": "Liquid and live widgets",
+          "body": [
+            "Static module previews highlight Liquid without evaluating it. Conditional branches may appear together. Imported scripts and form submissions are disabled; a local preview does not validate a working Slate form or application workflow.",
+            "For a missing widget preview, copy the rendered inner HTML of the exact part from a suitable Slate scenario. Replace applicant information and record-specific URLs with fictional data, omit tracking and session data, and save the capture at the path shown by the simulator. A capture changes the local preview only."
+          ],
+          "source": "src/simulator/fixtures/README.md; src/js/module-preview.js"
+        },
+        {
+          "id": "styles",
+          "title": "Modern and legacy styles",
+          "body": [
+            "Each individual module preview has its own document and CSS environment. Modern previews load the portal styling environment and current grad admissions CSS. Legacy previews load original styling, including shared legacy Styles modules from the owning view.",
+            "Local Slate CSS snapshots support comparison. They are preview dependencies, not extra stylesheets to deploy into Slate. External stylesheets and fonts still need network access; check the applied styles list when a preview looks unstyled."
+          ],
+          "source": "src/js/module-preview.js; src/js/portal-styles.js"
+        }
+      ]
+    },
+    {
+      "id": "filters",
+      "title": "Filters and visibility",
+      "eyebrow": "Pending Slate capture",
+      "summary": "Record the real visibility rules before approving the release.",
+      "articles": [
+        {
+          "id": "filter-status",
+          "title": "Visibility rules still need to be supplied",
+          "body": [
+            "Slate filter definitions have not been copied into the documentation registry. No applicant eligibility or visibility rule is inferred from a module name, audit status, CSS class, or preview result.",
+            "The filter register below is ready for the copied rules. Keep the exact Slate expression alongside a short plain-language explanation. Record the view, exact part ID, expected visible and hidden scenarios, and review evidence."
+          ],
+          "source": "docs/handoff/filters.json"
+        },
+        {
+          "id": "filter-capture",
+          "title": "Capture and verify a rule",
+          "body": [
+            "Copy each rule exactly from Slate and associate it with the exact module or view. Record how conditions combine, including all versus any logic, exclusions, and any parent view rule. Preserve the expression as text; documentation never executes it.",
+            "Use fictional scenario descriptions to document a positive case, a negative case, and relevant edge cases. Record the reviewer, review date, and result only after checking in Slate. A supplied rule remains unverified until its behavior has been confirmed."
+          ],
+          "source": "docs/handoff/filters.json"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "title": "Prepare the release",
+      "eyebrow": "2027 handoff",
+      "summary": "Complete the evidence and ownership before release approval.",
+      "articles": [
+        {
+          "id": "release-review",
+          "title": "Review before approval",
+          "body": [
+            "Confirm the intended views and modules with the release owner. Resolve workbook notes and any proposed deletions explicitly; a note such as CAN DELETE is not evidence that a module has been removed.",
+            "Capture and verify filters in Slate. Review visible, hidden, and edge scenarios, mobile and desktop layouts, keyboard navigation, form behavior, links, and production asset loading. Record unresolved issues and approval decisions in the team's release record."
+          ],
+          "source": "Recommended project release process"
+        },
+        {
+          "id": "maintenance",
+          "title": "Keep the guide current",
+          "body": [
+            "The interactive guide and Word export are generated from the same guide content and current audit inventory. Update guide.json for narrative, modules.json for source-reviewed module descriptions, scripts.json for inline behavior descriptions, and filters.json for supplied visibility rules under docs/handoff, then rebuild.",
+            "Assign a documentation owner and release approver before handoff. Their names and final signoff are not recorded yet. When module source, wrapper classes, view membership, or filters change, review the relevant documentation in the same change."
+          ],
+          "source": "docs/handoff/guide.json; docs/handoff/filters.json"
+        }
+      ]
+    }
+  ]
+}

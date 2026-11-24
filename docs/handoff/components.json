@@ -1,0 +1,172 @@
+{
+  "application-details": {
+    "title": "Application details",
+    "purpose": "Pre-decision and post-decision application information modules.",
+    "review": "Confirm displayed fields against the intended Slate applicant scenario."
+  },
+  "application-selector": {
+    "title": "Application selector",
+    "purpose": "Application selection records in Main View, FCE Evaluation Status and Admissions File Review Hub.",
+    "review": "Check the rendered choices and switching behavior in Slate; a static selector does not prove a working workflow."
+  },
+  "chatbot": {
+    "title": "Chatbot",
+    "purpose": "The Jill Chatbot module in Main View.",
+    "review": "Validate the live integration in Slate. Imported scripts do not execute in the isolated module preview."
+  },
+  "checklist": {
+    "title": "Checklists",
+    "purpose": "Checklist tables and related checklist parts across portal views.",
+    "review": "Check the exact desktop and mobile variant, required items, and applicant scenario. Do not treat an old or inactive name as a visibility rule."
+  },
+  "content-block": {
+    "title": "Content blocks",
+    "purpose": "General content and college-specific information blocks, including campus welcome and program information.",
+    "review": "Review the text, links, and exact variant. Confirm audience rules separately in Slate."
+  },
+  "debug-output": {
+    "title": "Debug output",
+    "purpose": "The College Category Test module in the audit.",
+    "review": "Confirm whether this diagnostic part belongs in the release and document the decision."
+  },
+  "divider": {
+    "title": "Dividers",
+    "purpose": "Horizontal Line modules used to separate content.",
+    "review": "Review spacing in the complete view rather than only in isolation."
+  },
+  "document-link": {
+    "title": "Document links",
+    "purpose": "Decision, financial aid, and other letter or document link modules.",
+    "review": "Check link text and the real destination using the correct applicant scenario. Eligibility must be confirmed from Slate rules."
+  },
+  "enrollment-actions": {
+    "title": "Enrollment actions",
+    "purpose": "Enrollment confirmation, course registration and enrollment overview records.",
+    "review": "Review the intended action and destination in Slate, including the correct deposit scenario."
+  },
+  "event-registration": {
+    "title": "Event registrations",
+    "purpose": "Admit and admitted student event registration records.",
+    "review": "Confirm event dates, audience, and live registration behavior before release."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "purpose": "FAQ modules in the inventory.",
+    "review": "Review question content, links, and any expanded content with keyboard navigation."
+  },
+  "form-action": {
+    "title": "Form actions",
+    "purpose": "Modules linking to financial status, acknowledgements, application review, and other forms.",
+    "review": "Confirm the correct form opens for the intended applicant. A preview does not validate form submission."
+  },
+  "form-widget": {
+    "title": "Embedded forms",
+    "purpose": "Missing SSN, next steps, and reply to offer form records.",
+    "review": "Review rendered form content and submission behavior in Slate. Use fictional information for local captures."
+  },
+  "hidden-fields": {
+    "title": "Hidden fields",
+    "purpose": "Hidden Fields records in the inventory.",
+    "review": "Expect little or no visible output. Validate data and dependencies in Slate rather than inventing visible content."
+  },
+  "materials-upload": {
+    "title": "Materials uploads",
+    "purpose": "Materials, final review materials, and uploader records.",
+    "review": "Validate accepted files, instructions, and actual upload behavior in Slate."
+  },
+  "messaging-block": {
+    "title": "Applicant messaging",
+    "purpose": "Pre-admit, post-admit, waitlist, and other messaging variants.",
+    "review": "Check the exact message and its audience rule. Module names are useful labels but do not establish eligibility."
+  },
+  "module-document-head": {
+    "title": "Document head",
+    "purpose": "Shared document head records, including a historically named Javascript part.",
+    "review": "Inspect the source and loaded dependencies. These parts may have no visible content."
+  },
+  "module-scripts": {
+    "title": "Module scripts",
+    "purpose": "Audited Javascript and Javascipt records.",
+    "review": "Inspect exact source and dependencies. Static previews disable imported scripts."
+  },
+  "module-styles": {
+    "title": "Module styles",
+    "purpose": "The Styles SOL record.",
+    "review": "Check the owning view and exact styles. Workbook deletion notes require an explicit release decision."
+  },
+  "navigation-card": {
+    "title": "Navigation cards",
+    "purpose": "Links to letters, materials, transactions, enrollment, support, and information.",
+    "review": "Confirm destinations and keyboard access in the full view and live portal."
+  },
+  "notification": {
+    "title": "Notifications",
+    "purpose": "Enrollment, financial, FCE, and other notice modules.",
+    "review": "Review the message, relevant dates, and live audience rule for each variant."
+  },
+  "payment-block": {
+    "title": "Payments",
+    "purpose": "Payment due, application fee, enrollment deposit, and related payment records.",
+    "review": "Verify amount, currency, empty states, and the real payment path in the approved test environment."
+  },
+  "photo-block": {
+    "title": "Photos and embedded media",
+    "purpose": "Desktop, mobile, and London photo section variants.",
+    "review": "Check responsive visibility, image text alternatives, crop, and any embedded media in the full view."
+  },
+  "portal-footer": {
+    "title": "Portal footer",
+    "purpose": "Footer records using the shared portal footer class.",
+    "review": "Review links, spacing, and how the footer follows the complete page content."
+  },
+  "portal-header": {
+    "title": "Portal header",
+    "purpose": "Header records across portal views.",
+    "review": "Review navigation, account menu, focus, and mobile behavior in the full view and live Slate."
+  },
+  "portal-navigation": {
+    "title": "Return navigation",
+    "purpose": "Return to Portal links.",
+    "review": "Check destination and keyboard focus after navigation."
+  },
+  "resource-links": {
+    "title": "Resource links",
+    "purpose": "Admit websites, scholarship guidelines, countdown, and information resources.",
+    "review": "Review destinations and time-sensitive content, including records marked for yearly updates."
+  },
+  "spacer": {
+    "title": "Spacing parts",
+    "purpose": "Space records used in view layout.",
+    "review": "Evaluate spacing in the full page. An empty isolated preview can be expected."
+  },
+  "status-summary": {
+    "title": "Status summaries",
+    "purpose": "FCE checklist headers, completed headers, and status records.",
+    "review": "Confirm text and state against the actual Slate scenario."
+  },
+  "status-tracker": {
+    "title": "Status trackers",
+    "purpose": "Stage and additional-document tracker variants in the inventory.",
+    "review": "Review each applicable stage and scenario in Slate. Variant labels are not evaluated by the static preview."
+  },
+  "student-comments": {
+    "title": "Student facing comments",
+    "purpose": "Student notes and comments records across views.",
+    "review": "Check the displayed message and audience. Remove real applicant information from any local capture."
+  },
+  "support-block": {
+    "title": "Support information",
+    "purpose": "Global Enrollment Support and Support modules.",
+    "review": "Confirm contact details, destinations, and content with the responsible team."
+  },
+  "video-upload": {
+    "title": "Video uploads",
+    "purpose": "The CPS Video module.",
+    "review": "Check the actual video workflow and instructions in Slate; a static capture documents appearance only."
+  },
+  "welcome-links": {
+    "title": "Welcome links",
+    "purpose": "College and program welcome page links.",
+    "review": "Confirm the exact destination and audience rule for each variant."
+  }
+}

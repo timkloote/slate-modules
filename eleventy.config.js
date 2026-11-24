@@ -3,6 +3,8 @@ import * as sass from 'sass';
 import { readdirSync } from 'node:fs';
 import { liveViews } from './src/js/live-views.js';
 import { inventory } from './scripts/simulator.js';
+import { handoffData } from './scripts/handoff.js';
+import { handoffWord } from './scripts/handoff-word.js';
 import { moduleReviewCatalog } from './scripts/module-review-catalog.js';
 import { expandPortalPartSelectors } from './scripts/portal-part-selectors.js';
 
@@ -12,6 +14,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget('src/modules/');
   eleventyConfig.addWatchTarget('src/legacy/modules/');
   eleventyConfig.addWatchTarget('src/simulator/');
+  eleventyConfig.addWatchTarget('docs/handoff/');
+  for (const file of ['scripts/handoff.js', 'scripts/handoff-module-details.js', 'scripts/handoff-word.js']) eleventyConfig.addWatchTarget(file);
+
   // The review script is generated below with its navigation destinations.
   // Never copy its empty source placeholders over the generated asset in serve mode.
   for (const file of readdirSync('src/js')) {
@@ -28,6 +33,8 @@ export default function (eleventyConfig) {
       if (error.code === 'ENOENT') return null;
       throw error;
     });
+    await mkdir('dist/downloads', { recursive: true });
+    await writeFile('dist/downloads/slate-2027-handoff.docx', handoffWord(handoffData()));
     if (!source) return;
     const audit = JSON.parse(await readFile('src/simulator/audit.json', 'utf8'));
     const { aliases, additionalModules = [] } = JSON.parse(await readFile('src/simulator/module-review-aliases.json', 'utf8'));
@@ -45,6 +52,7 @@ export default function (eleventyConfig) {
       ['simulator', 'simulator', 'expanded'],
       ['simulator-preview', 'simulator-preview', 'expanded'],
       ['module-preview', 'module-preview', 'expanded'],
+      ['handoff', 'handoff', 'expanded'],
     ]) {
       const result = sass.compile(`src/scss/${source}.scss`, { style });
       const css = expandPortalPartSelectors(result.css, aliases);

@@ -1,0 +1,208 @@
+{
+  "f140fc5a48d07a87d41f85c8ae30a8a491c643dc3bfff543607bbe5e8fbc4b26": {
+    "description": "Reads #md5guid through jQuery, stores sessionUserId, reads a saved gtmEventName, pushes an event to dataLayer if present, and clears the saved event name.",
+    "dependencies": [
+      "jQuery ($)",
+      "sessionStorage",
+      "window.dataLayer"
+    ],
+    "selectors": [
+      "#md5guid"
+    ],
+    "notes": [
+      "Reads analytics keys from session storage and writes diagnostic console messages. Confirm analytics behavior in the live portal."
+    ],
+    "reviewedOn": "2026-11-23"
+  },
+  "74609c43f561d03adcc22eb9aae53dc5a02ec9ab3a248f832af3fa7a6741c84b": {
+    "description": "Bootstraps Google Tag Manager and dynamically inserts its external gtm.js script. Uses container GTM-WGQLLJ.",
+    "dependencies": [
+      "https://www.googletagmanager.com/gtm.js",
+      "window.dataLayer"
+    ],
+    "selectors": [],
+    "notes": [
+      "The dynamically constructed analytics script is separate from the literal external script tags listed above."
+    ],
+    "reviewedOn": "2026-11-23"
+  },
+  "b3efd80e5e6a1857b351171c17be9b40a9936f8356732a407bf251b804132865": {
+    "description": "Bootstraps Google Tag Manager and dynamically inserts its external gtm.js script. Uses container GTM-PKNLJQX.",
+    "dependencies": [
+      "https://www.googletagmanager.com/gtm.js",
+      "window.dataLayer"
+    ],
+    "selectors": [],
+    "notes": [],
+    "reviewedOn": "2026-11-23"
+  },
+  "40d4b73601c14a563ddb3b09a6b0b88928630590776d2c83d43d38175928acae": {
+    "description": "On jQuery ready, replaces the selected #apps option label using the program Liquid value.",
+    "dependencies": [
+      "jQuery ($)",
+      "program Liquid value"
+    ],
+    "selectors": [
+      "#apps"
+    ],
+    "notes": [
+      "The Liquid value appears directly in JavaScript. Correct quoting and selected-option availability require Slate validation."
+    ],
+    "reviewedOn": "2026-11-23"
+  },
+  "e1ad7a45d5c7ae9aeffa4ce649fb0f2b0520a15274e56de6570e73ff6fdaea02": {
+    "description": "Initializes the rendered Missing SSN form with Slate FormFiller, registers its window form instance, and calls form.ready().",
+    "dependencies": [
+      "FW.$",
+      "FormFiller"
+    ],
+    "selectors": [
+      "#form_page_4a817ad1-3b76-49a2-a0d6-02a5a35cf3ee"
+    ],
+    "notes": [],
+    "reviewedOn": "2026-11-23"
+  },
+  "e17f2733d8d12a2fa8f68987a17157e3d393135df862b915f0b7f45ac78c563f": {
+    "description": "Wires the rendered form submit and save buttons to Slate FW.Lazy.Commit, validates submission, and checks FW.postbackEnabled.",
+    "dependencies": [
+      "FW.$",
+      "FW.Lazy.Commit",
+      "FW.postbackEnabled",
+      "rendered form instance"
+    ],
+    "selectors": [
+      "#form_4a817ad1-3b76-49a2-a0d6-02a5a35cf3ee_container",
+      "button.form_button_submit",
+      "button.form_button_save"
+    ],
+    "notes": [],
+    "reviewedOn": "2026-11-23"
+  },
+  "18ebe4836f91792c40c88b3b65cc741273cac45cb1c9c70fadd753abdabb2c05": {
+    "description": "Registers an embed postMessage handler for the enroll.northeastern.edu origin. It updates embedded markup or evaluates a returned script message and clears the Slate progress indicator.",
+    "dependencies": [
+      "FW.$",
+      "FW.Progress.Unload",
+      "messages from https://enroll.northeastern.edu"
+    ],
+    "selectors": [],
+    "notes": [
+      "This is retained Slate form-runtime source, not a standalone content script. No script message is evaluated by the documentation or static preview."
+    ],
+    "reviewedOn": "2026-11-23"
+  },
+  "dad4f2631f9d354b1ccdb4bd395ecd5ce212df00436d5ca101cab45eed3ecd35": {
+    "description": "Initializes the rendered enrollment tasks form, styles save controls, renames the submit button Save Progress, adds accordion toggles, and registers generated question and prompt conditions.",
+    "dependencies": [
+      "FW.$",
+      "FormFiller",
+      "rendered form conditional-logic methods"
+    ],
+    "selectors": [
+      "#form_page_13b0a4e6-0dd8-4995-885f-85fbeef19c1b",
+      "button.form_button_save",
+      ".form_button_submit",
+      ".accordion"
+    ],
+    "notes": [
+      "The source includes scenario-resolved true and false conditions. Do not treat them as the complete original form or college visibility configuration."
+    ],
+    "reviewedOn": "2026-11-23"
+  },
+  "c33698621158686b2996daf206794949fd568041decdd7262f18a14854b7e48f": {
+    "description": "Wires the rendered form submit and save buttons to Slate FW.Lazy.Commit, validates submission, and checks FW.postbackEnabled.",
+    "dependencies": [
+      "FW.$",
+      "FW.Lazy.Commit",
+      "FW.postbackEnabled",
+      "rendered form instance"
+    ],
+    "selectors": [
+      "#form_13b0a4e6-0dd8-4995-885f-85fbeef19c1b_container",
+      "button.form_button_submit",
+      "button.form_button_save"
+    ],
+    "notes": [],
+    "reviewedOn": "2026-11-23"
+  },
+  "2f199df97729e4b3b5323ef6a9e426b3cda9b8c2ced4679bbcfb67b48b3b3eb3": {
+    "description": "On DOMContentLoaded, inserts a Payments heading and no-payments-due text when the original or mapped clone payment part exists and has no child elements.",
+    "dependencies": [
+      "DOM ready",
+      "live payment part wrapper"
+    ],
+    "selectors": [
+      "#part_2dd69944-5553-456a-8b05-4c6903e6f2be",
+      "#part_039d29bd-7971-4365-97d8-12796df5329c"
+    ],
+    "notes": [
+      "The Visit Campus block and other legacy modifications are commented out. They are preserved as reference, not active behavior."
+    ],
+    "reviewedOn": "2026-11-23"
+  },
+  "b132b14bfcb20a9abccf69b920297dd8e6a10a21745339a1d5e42037850675a9": {
+    "description": "Bootstraps Google Tag Manager and dynamically inserts its external gtm.js script. Uses container GTM-WGQLLJ.",
+    "dependencies": [
+      "https://www.googletagmanager.com/gtm.js",
+      "window.dataLayer"
+    ],
+    "selectors": [],
+    "notes": [],
+    "reviewedOn": "2026-11-23"
+  },
+  "33a567db2c7911d03c6babaae2b4d8720fd57bfa38480403e8a0184a33ff4eb0": {
+    "description": "On DOMContentLoaded, adds the Visit Campus heading and introduction if .applicant_events_widget exists. Older portal adjustments remain inside block comments and do not execute.",
+    "dependencies": [
+      "DOM ready"
+    ],
+    "selectors": [
+      ".applicant_events_widget"
+    ],
+    "notes": [
+      "The legacy maincolumn, leftcolumn and rightcolumn DOM-moving code was removed according to the source comments."
+    ],
+    "reviewedOn": "2026-11-23"
+  },
+  "ba8b049b40de7498310bcab97c576415dac33aac658665f544a037e4dffde0df": {
+    "description": "On DOMContentLoaded, adds the Visit Campus heading and introduction if .applicant_events_widget exists. Older portal adjustments remain inside block comments and do not execute.",
+    "dependencies": [
+      "DOM ready"
+    ],
+    "selectors": [
+      ".applicant_events_widget"
+    ],
+    "notes": [
+      "Legacy selectors inside block comments are not counted as active selectors."
+    ],
+    "reviewedOn": "2026-11-23"
+  },
+  "b850b44e66e4d62684bd79490c9621f62b2202338011a61ee7cfa31a39ccb80c": {
+    "description": "Builds an asynchronous script for offer response form 323f756b-cdac-4a10-a96b-460c3ddf1a40, appends page query parameters and inserts it before the first script tag.",
+    "dependencies": [
+      "Slate form embed service; intended host needs confirmation",
+      "location.search",
+      "an existing script element"
+    ],
+    "selectors": [
+      "script",
+      "#form_323f756b-cdac-4a10-a96b-460c3ddf1a40"
+    ],
+    "notes": [
+      "The constructed URL starts https:///register/ without a hostname. Record this as a release review issue; do not assume the form loads successfully."
+    ],
+    "reviewedOn": "2026-11-23"
+  },
+  "7035b502d6c363a08cb8d35d36787ef88f305aa44a7468c1606354e1fe431216": {
+    "description": "On DOMContentLoaded, adds the Visit Campus heading and introduction if .applicant_events_widget exists. Older portal adjustments remain inside block comments and do not execute.",
+    "dependencies": [
+      "DOM ready"
+    ],
+    "selectors": [
+      ".applicant_events_widget"
+    ],
+    "notes": [
+      "Legacy selectors inside block comments are not counted as active selectors."
+    ],
+    "reviewedOn": "2026-11-23"
+  }
+}

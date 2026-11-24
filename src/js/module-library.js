@@ -80,11 +80,20 @@ export async function initModuleLibrary() {
       $(mode + '-preview').src = url;
     }
     const related = relatedModules(module, modules);
+    const variants = $('module-variant');
+    if (variants) {
+      variants.replaceChildren(...[module, ...related.map(match => match.module)].map(item => option(item.partId, `${item.name} · ${item.viewName} · ${item.deleted ? 'Deleted' : item.status} · ${item.partId}`)));
+      variants.value = module.partId;
+    }
     $('related-modules').replaceChildren(...related.map(({ module, reason }) => moduleLink(module, `${module.viewName} · ${reason}`)));
     if (!related.length) $('related-modules').textContent = 'No other modules share this component class or name.';
     updateNavigation(); stateToUrl();
   }
   for (const id of ['catalog-view', 'catalog-family']) $(id).addEventListener('change', filter);
+  $('module-variant')?.addEventListener('change', event => {
+    const module = modules.find(item => item.partId === event.target.value);
+    if (module) select(module);
+  });
   $('catalog-search').addEventListener('input', filter);
   $('module-width').addEventListener('change', () => { applyWidth(); stateToUrl(); });
   $('module-prev').addEventListener('click', () => { const index = filtered.indexOf(selected); if (index > 0) select(filtered[index - 1]); });

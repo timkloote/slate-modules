@@ -1,0 +1,4 @@
+{
+  "description": "Copy exact Slate visibility rules here. Empty means not supplied, never unrestricted visibility.",
+  "rules": []
+}
