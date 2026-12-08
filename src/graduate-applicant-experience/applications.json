@@ -1,0 +1,225 @@
+[
+  {
+    "college": "KHOURY COLLEGE",
+    "program": "MS in Computer Science – Align",
+    "status": "Your application is in.",
+    "detail": "We're awaiting additional materials.",
+    "campus": "Boston",
+    "stage": 1,
+    "id": "10000001",
+    "tasks": [
+      "Upload your résumé",
+      "Arrange for your official transcript",
+      "Review instructions for completing your file"
+    ],
+    "statuses": [
+      [
+        "Résumé",
+        "Awaiting receipt",
+        false
+      ],
+      [
+        "Recommendation",
+        "Received",
+        true
+      ],
+      [
+        "Official transcript",
+        "Awaiting receipt",
+        false
+      ],
+      [
+        "Application fee",
+        "Received",
+        true
+      ]
+    ],
+    "community": "Meet the Align community and discover what's happening on our Boston campus.",
+    "welcome": "A message from the Align program.",
+    "events": [
+      [
+        "12",
+        "MS in Computer Science – Align Information Session",
+        "Virtual"
+      ],
+      [
+        "21",
+        "Meet the Align Student Community",
+        "Boston campus"
+      ]
+    ]
+  },
+  {
+    "college": "COLLEGE OF ENGINEERING",
+    "program": "MS in Information Systems",
+    "status": "We're reviewing your application.",
+    "detail": "We'll be in touch when your decision is available.",
+    "campus": "Toronto",
+    "stage": 2,
+    "id": "10000002",
+    "tasks": [
+      "Review your credential evaluation requirements*"
+    ],
+    "statuses": [
+      [
+        "Application materials",
+        "Received",
+        true
+      ],
+      [
+        "Credential evaluation",
+        "Pending",
+        false
+      ],
+      [
+        "Final review of academic credentials",
+        "Pending",
+        false
+      ]
+    ],
+    "international": true,
+    "community": "Meet the Information Systems community and explore life at Northeastern in Toronto.",
+    "welcome": "A message from your Information Systems program.",
+    "events": [
+      [
+        "14",
+        "MS in Information Systems Information Session",
+        "Virtual"
+      ],
+      [
+        "25",
+        "Meet Your Information Systems Faculty",
+        "Toronto campus"
+      ]
+    ]
+  },
+  {
+    "college": "D’AMORE-MCKIM SCHOOL OF BUSINESS",
+    "program": "Master of Business Administration",
+    "status": "You’ve been conditionally admitted.",
+    "detail": "Review the conditions of your offer.",
+    "campus": "Boston",
+    "stage": 3,
+    "id": "10000003",
+    "tasks": [
+      "Review your conditional admission letter",
+      "Complete admission conditions",
+      "Review your financial award, if applicable",
+      "Arrange for final official transcripts",
+      "Confirm your enrollment, when eligible"
+    ],
+    "statuses": [
+      [
+        "Admission decision",
+        "Conditional admission",
+        true
+      ],
+      [
+        "Admission conditions",
+        "Pending verification",
+        false
+      ],
+      [
+        "Final review of academic credentials",
+        "Pending",
+        false
+      ]
+    ],
+    "community": "Get to know your fellow MBA students and discover what's waiting for you at D'Amore-McKim.",
+    "welcome": "A welcome from your MBA program.",
+    "events": [
+      [
+        "15",
+        "MBA Admitted Student Welcome",
+        "Virtual"
+      ],
+      [
+        "27",
+        "Connect With Current MBA Students",
+        "Boston campus"
+      ]
+    ],
+    "admit": true,
+    "decision": {
+      "title": "Your conditional admission offer",
+      "intro": "Your admission is subject to the requirements outlined in your official letter.",
+      "actions": [
+        "View official conditional admission letter",
+        "View financial award letter, if available"
+      ]
+    }
+  },
+  {
+    "college": "COLLEGE OF PROFESSIONAL STUDIES",
+    "program": "MPS in Analytics",
+    "status": "Your application is in progress.",
+    "detail": "Pick up where you left off.",
+    "campus": "Boston",
+    "stage": 0,
+    "id": "10000004",
+    "tasks": [
+      "Continue your application",
+      "Review and submit your application"
+    ],
+    "statuses": [
+      [
+        "Application",
+        "Started",
+        false
+      ]
+    ],
+    "community": "Get to know the Analytics community in Boston.",
+    "welcome": "A message from the Analytics program.",
+    "events": [
+      [
+        "18",
+        "MPS in Analytics Information Session",
+        "Virtual"
+      ],
+      [
+        "28",
+        "Meet Analytics Students",
+        "Boston campus"
+      ]
+    ]
+  },
+  {
+    "college": "KHOURY COLLEGE",
+    "program": "MS in Artificial Intelligence",
+    "status": "Your decision is available.",
+    "detail": "Review your official decision letter.",
+    "campus": "Boston",
+    "stage": 3,
+    "id": "10000005",
+    "tasks": [
+      "Review your official decision letter"
+    ],
+    "statuses": [
+      [
+        "Admission decision",
+        "Available",
+        true
+      ]
+    ],
+    "community": "Meet the Artificial Intelligence community in Boston.",
+    "welcome": "A message from the Artificial Intelligence program.",
+    "events": [
+      [
+        "19",
+        "MS in Artificial Intelligence Information Session",
+        "Virtual"
+      ],
+      [
+        "29",
+        "Connect with AI Graduate Students",
+        "Boston campus"
+      ]
+    ],
+    "decision": {
+      "title": "Your admission decision",
+      "actions": [
+        "View official decision letter"
+      ]
+    }
+  }
+]

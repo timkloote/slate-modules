@@ -15,6 +15,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget('src/legacy/modules/');
   eleventyConfig.addWatchTarget('src/simulator/');
   eleventyConfig.addWatchTarget('docs/handoff/');
+  eleventyConfig.addWatchTarget('src/graduate-applicant-experience/');
+  eleventyConfig.addPassthroughCopy({ 'src/graduate-applicant-experience/assets': 'graduate-applicant-experience/assets' });
   for (const file of ['scripts/handoff.js', 'scripts/handoff-module-details.js', 'scripts/handoff-word.js']) eleventyConfig.addWatchTarget(file);
 
   // The review script is generated below with its navigation destinations.

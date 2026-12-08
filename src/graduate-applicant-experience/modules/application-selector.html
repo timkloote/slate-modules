@@ -1,0 +1,29 @@
+<!-- Module: Application Selector (Tabs). Slate data source: apps, program, global_pathway, app_guid. -->
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head><title></title></head>
+  <body>
+    <nav aria-label="Your applications" class="gae-slate-selector" data-slate-application-selector="" data-current-application="{{app_guid | escape}}">
+      <h2>Your applications</h2>
+      <div class="gae-app-grid gae-slate-tabs">
+        {% assign current_in_apps = false %}
+        {% capture application_links %}
+          {% for result in {{apps}} %}
+            {% if result.guid == app_guid %}{% assign current_in_apps = true %}{% endif %}
+            <a class="gae-app-card" data-application-guid="{{result.guid | escape}}" href="/apply/?id={{result.guid | escape}}&amp;r=status"{% if result.guid == app_guid %} aria-current="page"{% endif %}>
+              <span class="gae-eyebrow">{{result.college | escape}}</span>
+              <strong class="gae-program">{% if global_pathway == 'Y' %}Global Pathway{% else %}{{result.program | escape}}{% endif %}{% if result.college == 'College of Engineering' and result.concentration != blank %} – {{result.concentration | escape}}{% endif %}</strong>
+              <span>{{result.campus | escape}}{% if result.campus != blank and result.term != blank %} · {% endif %}{{result.term | escape}}</span>
+            </a>
+          {% endfor %}
+        {% endcapture %}
+        {% if current_in_apps == false and program != blank %}
+          <span class="gae-app-card" data-current-fallback="" aria-current="page">
+            <span class="gae-eyebrow">Current application</span>
+            <strong class="gae-program">{% if global_pathway == 'Y' %}Global Pathway{% else %}{{program | escape}}{% endif %}</strong>
+          </span>
+        {% endif %}
+        {{application_links}}
+      </div>
+    </nav>
+  </body>
+</html>
